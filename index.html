@@ -45,7 +45,7 @@
             <p>发现令人惊叹的旅行目的地，开启您的精彩旅程。国内旅游、国外旅游、自助旅游、自驾旅游，总有一种方式适合您。</p>
         </hgroup>
         <div class="features">
-            <div class="feature">
+            <a href="featured-routes.html" class="feature">
                 <div class="feature-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -54,8 +54,8 @@
                 </div>
                 <div class="feature-title">精选线路</div>
                 <div class="feature-desc">千条精选</div>
-            </div>
-            <div class="feature">
+            </a>
+            <a href="quick-booking.html" class="feature">
                 <div class="feature-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <circle cx="12" cy="12" r="10"></circle>
@@ -64,8 +64,8 @@
                 </div>
                 <div class="feature-title">极速预订</div>
                 <div class="feature-desc">便捷高效</div>
-            </div>
-            <div class="feature">
+            </a>
+            <a href="safety.html" class="feature">
                 <div class="feature-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
@@ -73,29 +73,30 @@
                 </div>
                 <div class="feature-title">安全保障</div>
                 <div class="feature-desc">出行无忧</div>
-            </div>
+            </a>
         </div>
         <div class="decoration decoration-1"></div>
         <div class="decoration decoration-2"></div>
         <div class="decoration decoration-3"></div>
     </div>
 </div>
-<div class="search">
+<div class="search scroll-animate">
     <div class="search-box">
         <div class="search-inner">
-            <input class="input" type="text" placeholder="请输入旅游景点或城市">
-            <div class="button">搜索</div>
+            <input class="input" type="text" id="searchInput" placeholder="请输入旅游景点或城市">
+            <div class="button" id="searchButton">搜索</div>
         </div>
+        <div class="search-results" id="searchResults"></div>
     </div>
 </div>
 <div class="tour">
-    <div class="section-header">
+    <div class="section-header scroll-animate">
         <h2>热门旅游</h2>
         <p class="section-subtitle">国内旅游、国外旅游、自助旅游、自驾旅游、油轮签证、主题旅游等各种最新热门旅游推荐</p>
         <div class="section-divider"></div>
     </div>
     <div class="tour-grid">
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-100">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour1.jpg" alt="">
@@ -114,7 +115,7 @@
     <div class="type">国内长线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-200">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour2.jpg" alt="">
@@ -133,7 +134,7 @@
     <div class="type">出境长线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-300">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour3.jpg" alt="">
@@ -152,7 +153,7 @@
     <div class="type">国内短线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-400">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour4.jpg" alt="">
@@ -171,7 +172,7 @@
     <div class="type">出境短线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-500">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour5.jpg" alt="">
@@ -190,7 +191,7 @@
     <div class="type">出境长线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-600">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour6.jpg" alt="">
@@ -209,7 +210,7 @@
     <div class="type">出境短线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-100">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour7.jpg" alt="">
@@ -228,7 +229,7 @@
     <div class="type">出境长线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-200">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour8.jpg" alt="">
@@ -247,7 +248,7 @@
     <div class="type">出境长线</div>
     </a>
     </figure>
-    <figure class="card">
+    <figure class="card scroll-animate animate-delay-300">
     <a href="tour-detail.html">
         <div class="img-container">
         <img src="img/tour9.jpg" alt="">
@@ -268,7 +269,7 @@
     </figure>
     </div>
 </div>
-<footer id="footer">
+<footer id="footer" class="scroll-animate">
 <div class="top">
 <div class="block left">
 <h3>合作伙伴</h3>
@@ -304,6 +305,261 @@
 <div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
 </footer>
 
+<script>
+const tourData = [
+	{
+		id: 1,
+		title: '曼谷-芭提雅6日游',
+		city: '曼谷',
+		cityOther: '芭提雅',
+		keywords: ['曼谷', '芭提雅', '泰国', '东南亚', '海岛'],
+		price: 2864,
+		satisfaction: 77,
+		type: '国内长线',
+		img: 'img/tour1.jpg',
+		desc: '包团特惠，超丰富景点，升级1晚国五，无自费'
+	},
+	{
+		id: 2,
+		title: '马尔代夫6日游',
+		city: '马尔代夫',
+		keywords: ['马尔代夫', '马代', '海岛', '蜜月', '度假'],
+		price: 8864,
+		satisfaction: 95,
+		type: '出境长线',
+		img: 'img/tour2.jpg',
+		desc: '浪漫海岛之旅，享受蓝天白云沙滩'
+	},
+	{
+		id: 3,
+		title: '海南双飞5日游',
+		city: '三亚',
+		cityOther: '海南',
+		keywords: ['三亚', '海南', '海岛', '度假', '热带'],
+		price: 2580,
+		satisfaction: 88,
+		type: '国内短线',
+		img: 'img/tour3.jpg',
+		desc: '热带风情，三亚度假，蜈支洲岛潜水'
+	},
+	{
+		id: 4,
+		title: '日本东京8日游',
+		city: '东京',
+		cityOther: '大阪',
+		keywords: ['东京', '大阪', '日本', '富士山', '樱花'],
+		price: 7580,
+		satisfaction: 92,
+		type: '出境短线',
+		img: 'img/tour4.jpg',
+		desc: '东京大阪双城记，富士山、温泉、和服体验'
+	},
+	{
+		id: 5,
+		title: '法瑞意德12日游',
+		city: '巴黎',
+		cityOther: '瑞士、意大利、德国',
+		keywords: ['巴黎', '法国', '瑞士', '意大利', '德国', '欧洲'],
+		price: 12864,
+		satisfaction: 89,
+		type: '出境长线',
+		img: 'img/tour5.jpg',
+		desc: '欧洲四国深度游，巴黎铁塔、瑞士雪山'
+	},
+	{
+		id: 6,
+		title: '巴厘岛6日半自助游',
+		city: '巴厘岛',
+		keywords: ['巴厘岛', '印尼', '海岛', '度假', '蓝梦岛'],
+		price: 5680,
+		satisfaction: 91,
+		type: '出境短线',
+		img: 'img/tour6.jpg',
+		desc: '蓝梦出海，独栋别墅，悦榕庄下午茶'
+	},
+	{
+		id: 7,
+		title: '塞舌尔迪拜9日游',
+		city: '迪拜',
+		cityOther: '塞舌尔',
+		keywords: ['迪拜', '塞舌尔', '阿联酋', '奢华', '海岛'],
+		price: 15880,
+		satisfaction: 94,
+		type: '出境长线',
+		img: 'img/tour7.jpg',
+		desc: '一游两国，4晚塞舌尔海岛，2晚迪拜奢华'
+	},
+	{
+		id: 8,
+		title: '土耳其9日游',
+		city: '伊斯坦布尔',
+		cityOther: '卡帕多奇亚',
+		keywords: ['土耳其', '伊斯坦布尔', '热气球', '棉花堡', '浪漫'],
+		price: 7999,
+		satisfaction: 93,
+		type: '出境长线',
+		img: 'img/tour8.jpg',
+		desc: '花样姐姐同款行程，热气球、棉花堡'
+	},
+	{
+		id: 9,
+		title: '日本大阪6日游',
+		city: '大阪',
+		cityOther: '京都、箱根',
+		keywords: ['大阪', '京都', '箱根', '日本', '温泉'],
+		price: 6580,
+		satisfaction: 87,
+		type: '出境短线',
+		img: 'img/tour9.jpg',
+		desc: '大阪京都箱根双飞，不走回头路'
+	}
+];
+
+const searchInput = document.getElementById('searchInput');
+const searchButton = document.getElementById('searchButton');
+const searchResults = document.getElementById('searchResults');
+
+function highlightText(text, query) {
+	if (!query) return text;
+	const regex = new RegExp(`(${query})`, 'gi');
+	return text.replace(regex, '<span class="search-highlight">$1</span>');
+}
+
+function searchTours(query) {
+	if (!query || query.trim() === '') {
+		searchResults.classList.remove('active');
+		return [];
+	}
+	
+	const lowerQuery = query.toLowerCase().trim();
+	const results = tourData.filter(tour => {
+		const allText = [
+			tour.title,
+			tour.city,
+			tour.cityOther || '',
+			tour.desc,
+			tour.type,
+			...tour.keywords
+		].join(' ').toLowerCase();
+		return allText.includes(lowerQuery);
+	});
+	
+	return results;
+}
+
+function displayResults(results, query) {
+	if (results.length === 0) {
+		searchResults.innerHTML = `
+			<div class="search-hint">搜索结果</div>
+			<div class="no-results">
+				没有找到相关的旅游项目<br>
+				<small>试试其他关键词，如：曼谷、三亚、日本</small>
+			</div>
+		`;
+	} else {
+		searchResults.innerHTML = `
+			<div class="search-hint">找到 ${results.length} 个相关旅游项目</div>
+			${results.map(tour => `
+				<div class="result-item" data-id="${tour.id}">
+					<img src="${tour.img}" alt="${tour.title}" class="result-img">
+					<div class="result-info">
+						<div class="result-title">${highlightText(tour.title, query)}</div>
+						<div class="result-location">
+							<span>📍 ${highlightText(tour.city, query)}</span>
+							${tour.cityOther ? ` | ${highlightText(tour.cityOther, query)}` : ''}
+							<span style="margin-left: 8px;">★ ${tour.satisfaction}%</span>
+						</div>
+					</div>
+					<div class="result-price">¥${tour.price}<span>/人起</span></div>
+				</div>
+			`).join('')}
+		`;
+		
+		document.querySelectorAll('.result-item').forEach(item => {
+			item.addEventListener('click', () => {
+				window.location.href = 'tour-detail.html';
+			});
+		});
+	}
+	
+	searchResults.classList.add('active');
+}
+
+let searchTimeout;
+searchInput.addEventListener('input', (e) => {
+	clearTimeout(searchTimeout);
+	searchTimeout = setTimeout(() => {
+		const query = e.target.value;
+		const results = searchTours(query);
+		displayResults(results, query);
+	}, 200);
+});
+
+searchInput.addEventListener('focus', () => {
+	const query = searchInput.value;
+	if (query && query.trim() !== '') {
+		const results = searchTours(query);
+		displayResults(results, query);
+	}
+});
+
+searchInput.addEventListener('keypress', (e) => {
+	if (e.key === 'Enter') {
+		performSearch();
+	}
+});
+
+searchButton.addEventListener('click', performSearch);
+
+function performSearch() {
+	const query = searchInput.value;
+	if (!query || query.trim() === '') {
+		alert('请输入搜索关键词');
+		return;
+	}
+	
+	const results = searchTours(query);
+	if (results.length === 0) {
+		displayResults(results, query);
+	} else {
+		displayResults(results, query);
+	}
+}
+
+document.addEventListener('click', (e) => {
+	if (!searchInput.contains(e.target) && !searchResults.contains(e.target) && !searchButton.contains(e.target)) {
+		searchResults.classList.remove('active');
+	}
+});
+
+function initScrollAnimation() {
+	const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-animate-left, .scroll-animate-right, .scroll-animate-scale, .scroll-animate-fade');
+	
+	const observerOptions = {
+		root: null,
+		rootMargin: '0px 0px -50px 0px',
+		threshold: 0.1
+	};
+	
+	const observer = new IntersectionObserver((entries) => {
+		entries.forEach(entry => {
+			if (entry.isIntersecting) {
+				entry.target.classList.add('animate-in');
+			}
+		});
+	}, observerOptions);
+	
+	animatedElements.forEach(el => {
+		observer.observe(el);
+	});
+}
+
+document.addEventListener('DOMContentLoaded', initScrollAnimation);
+
+if (document.readyState === 'complete' || document.readyState === 'interactive') {
+	initScrollAnimation();
+}
+</script>
 
 </body>
 </html>

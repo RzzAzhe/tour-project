@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+	<meta charset="UTF-8">
+	<title>精选路线--旅游网站</title>
+	<link rel="stylesheet" href="css/column.css">
+	<link rel="stylesheet" href="css/basic.css">
+	<style>
+	.featured-section {
+		margin-bottom: 40px;
+	}
+	.featured-section h3 {
+		font-size: 24px;
+		color: var(--text-primary);
+		margin-bottom: 20px;
+		padding-left: 10px;
+		border-left: 4px solid var(--primary-color);
+	}
+	.featured-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 24px;
+	}
+	.featured-card {
+		background: var(--bg-primary);
+		border-radius: var(--radius-xl);
+		overflow: hidden;
+		box-shadow: var(--shadow-sm);
+		transition: all var(--transition-normal);
+		position: relative;
+	}
+	.featured-card:hover {
+		transform: translateY(-8px);
+		box-shadow: var(--shadow-xl);
+	}
+	.featured-card .card-badge {
+		position: absolute;
+		top: 16px;
+		left: 16px;
+		background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+		color: #fff;
+		padding: 6px 16px;
+		border-radius: 20px;
+		font-size: 12px;
+		font-weight: 600;
+		z-index: 2;
+	}
+	.featured-card .card-img {
+		height: 200px;
+		overflow: hidden;
+	}
+	.featured-card .card-img img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		transition: transform var(--transition-slow);
+	}
+	.featured-card:hover .card-img img {
+		transform: scale(1.1);
+	}
+	.featured-card .card-content {
+		padding: 20px;
+	}
+	.featured-card .card-title {
+		font-size: 18px;
+		font-weight: 600;
+		color: var(--text-primary);
+		margin-bottom: 8px;
+	}
+	.featured-card .card-desc {
+		font-size: 14px;
+		color: var(--text-secondary);
+		line-height: 1.6;
+		margin-bottom: 16px;
+	}
+	.featured-card .card-footer {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding-top: 16px;
+		border-top: 1px solid var(--border-color);
+	}
+	.featured-card .card-price {
+		font-size: 20px;
+		font-weight: 700;
+		color: var(--danger-color);
+	}
+	.featured-card .card-price span {
+		font-size: 14px;
+		color: var(--text-light);
+		font-weight: normal;
+	}
+	.featured-card .card-btn {
+		padding: 10px 20px;
+		background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+		color: #fff;
+		border-radius: var(--radius-md);
+		font-size: 14px;
+		font-weight: 500;
+		transition: all var(--transition-normal);
+	}
+	.featured-card .card-btn:hover {
+		transform: translateY(-2px);
+		box-shadow: var(--shadow-lg);
+	}
+	.featured-highlight {
+		background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+		border-radius: var(--radius-xl);
+		padding: 40px;
+		margin-bottom: 40px;
+		color: #fff;
+		position: relative;
+		overflow: hidden;
+	}
+	.featured-highlight::before {
+		content: '';
+		position: absolute;
+		top: -50%;
+		right: -10%;
+		width: 400px;
+		height: 400px;
+		background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+		border-radius: 50%;
+	}
+	.featured-highlight-content {
+		position: relative;
+		z-index: 1;
+	}
+	.featured-highlight h3 {
+		font-size: 28px;
+		font-weight: 700;
+		margin-bottom: 12px;
+	}
+	.featured-highlight p {
+		font-size: 16px;
+		opacity: 0.9;
+		margin-bottom: 24px;
+		max-width: 600px;
+	}
+	.featured-highlight-stats {
+		display: flex;
+		gap: 40px;
+	}
+	.featured-highlight-stats .stat {
+		text-align: center;
+	}
+	.featured-highlight-stats .stat .number {
+		font-size: 36px;
+		font-weight: 700;
+		margin-bottom: 4px;
+	}
+	.featured-highlight-stats .stat .label {
+		font-size: 14px;
+		opacity: 0.8;
+	}
+	</style>
+</head>
+<body>
+<header>
+	<nav id="nav">
+	<div id="logo">
+		<a href="index.html">
+			<div class="logo-icon">
+				<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path d="M21 16V14L13 9V3.5C13 2.67 12.33 2 11.5 2C10.67 2 10 2.67 10 3.5V9L2 14V16L10 13.5V19L8 20.5V22L11.5 21L15 22V20.5L13 19V13.5L21 16Z" fill="#3b82f6"/>
+					<path d="M11.5 2C10.67 2 10 2.67 10 3.5V9L2 14V16L10 13.5V19L8 20.5V22L11.5 21L15 22V20.5L13 19V13.5L21 16V14L13 9V3.5C13 2.67 12.33 2 11.5 2Z" fill="url(#gradient)" fill-opacity="0.8"/>
+					<defs>
+						<linearGradient id="gradient" x1="2" y1="2" x2="22" y2="22">
+							<stop offset="0%" stop-color="#3b82f6"/>
+							<stop offset="100%" stop-color="#06b6d4"/>
+						</linearGradient>
+					</defs>
+				</svg>
+			</div>
+			<div class="logo-text">
+				<span class="logo-title">雪花旅游</span>
+				<span class="logo-subtitle">XUEHUA TRAVEL</span>
+			</div>
+		</a>
+	</div>
+	<ul>
+		<li><a href="index.html">首页</a></li>
+		<li><a href="informations.html">旅游资讯</a></li>
+		<li><a href="ticket.html">机票订购</a></li>
+		<li><a href="scenery.html">风景欣赏</a></li>
+        <li><a href="about.html">公司简介</a></li>
+	</ul>
+	</nav>
+</header>
+<div id="headline">
+    <div class="headline">
+    <hgroup>
+        <h2>精选路线</h2>
+        <p>千条精选旅游线路，为您精心挑选最优质的旅行体验</p>
+        </hgroup>
+    </div>
+</div>
+<div id="container">
+<article class="list">
+	<div class="featured-highlight">
+		<div class="featured-highlight-content">
+			<h3>雪花旅游精选路线</h3>
+			<p>我们精选全球各地最优质的旅游线路，从热门景点到小众秘境，为您提供丰富多样的旅行选择。每条线路都经过严格筛选，确保您拥有最佳的旅行体验。</p>
+			<div class="featured-highlight-stats">
+				<div class="stat">
+					<div class="number">1000+</div>
+					<div class="label">精选线路</div>
+				</div>
+				<div class="stat">
+					<div class="number">50万+</div>
+					<div class="label">满意游客</div>
+				</div>
+				<div class="stat">
+					<div class="number">99%</div>
+					<div class="label">好评率</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="featured-section">
+		<h3>热门推荐</h3>
+		<div class="featured-grid">
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">热门推荐</div>
+				<div class="card-img">
+					<img src="img/tour1.jpg" alt="曼谷-芭提雅6日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">曼谷-芭提雅6日游</h4>
+					<p class="card-desc">包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券</p>
+					<div class="card-footer">
+						<div class="card-price">¥2864 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">蜜月首选</div>
+				<div class="card-img">
+					<img src="img/tour2.jpg" alt="马尔代夫6日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">马尔代夫6日游</h4>
+					<p class="card-desc">浪漫海岛之旅，享受蓝天白云沙滩，升级水上别墅，体验极致奢华</p>
+					<div class="card-footer">
+						<div class="card-price">¥8864 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">度假胜地</div>
+				<div class="card-img">
+					<img src="img/tour3.jpg" alt="海南双飞5日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">海南双飞5日游</h4>
+					<p class="card-desc">热带风情，三亚度假，蜈支洲岛潜水，亚龙湾沙滩，尽享阳光</p>
+					<div class="card-footer">
+						<div class="card-price">¥2580 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+		</div>
+	</div>
+
+	<div class="featured-section">
+		<h3>出境精选</h3>
+		<div class="featured-grid">
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">深度探索</div>
+				<div class="card-img">
+					<img src="img/tour4.jpg" alt="日本东京8日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">日本东京8日游</h4>
+					<p class="card-desc">东京大阪双城记，富士山、温泉、和服体验，深度探索日本文化</p>
+					<div class="card-footer">
+						<div class="card-price">¥7580 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">欧洲经典</div>
+				<div class="card-img">
+					<img src="img/tour5.jpg" alt="法瑞意德12日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">法瑞意德12日游</h4>
+					<p class="card-desc">欧洲四国深度游，巴黎铁塔、瑞士雪山、意大利水城、德国城堡</p>
+					<div class="card-footer">
+						<div class="card-price">¥12864 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">蜜月首选</div>
+				<div class="card-img">
+					<img src="img/tour6.jpg" alt="巴厘岛6日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">巴厘岛6日游</h4>
+					<p class="card-desc">蓝梦出海，独栋别墅，悦榕庄下午茶，纯玩无购物，度假首选</p>
+					<div class="card-footer">
+						<div class="card-price">¥5680 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+		</div>
+	</div>
+
+	<div class="featured-section">
+		<h3>奢华体验</h3>
+		<div class="featured-grid">
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">奢华之旅</div>
+				<div class="card-img">
+					<img src="img/tour7.jpg" alt="塞舌尔迪拜9日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">塞舌尔迪拜9日游</h4>
+					<p class="card-desc">一游两国，4晚塞舌尔海岛，2晚迪拜奢华，香港EK往返</p>
+					<div class="card-footer">
+						<div class="card-price">¥15880 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">浪漫之旅</div>
+				<div class="card-img">
+					<img src="img/tour8.jpg" alt="土耳其9日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">土耳其9日游</h4>
+					<p class="card-desc">花样姐姐同款行程，热气球、棉花堡、蓝色清真寺，浪漫土耳其</p>
+					<div class="card-footer">
+						<div class="card-price">¥7999 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+			<a href="tour-detail.html" class="featured-card">
+				<div class="card-badge">文化之旅</div>
+				<div class="card-img">
+					<img src="img/tour9.jpg" alt="日本大阪6日游">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title">日本大阪6日游</h4>
+					<p class="card-desc">大阪京都箱根双飞，不走回头路，境外无自费，超值之旅</p>
+					<div class="card-footer">
+						<div class="card-price">¥6580 <span>起</span></div>
+						<span class="card-btn">查看详情</span>
+					</div>
+				</div>
+			</a>
+		</div>
+	</div>
+</article>
+<aside class="sidebar">
+    <div class="recommend sidebox">
+    <h3>景点推荐</h3>
+    <div class="tag">
+    <ul>
+		<li><a href="###">曼谷(12)</a></li>
+		<li><a href="###">东京(5)</a></li>
+		<li><a href="###">西双版纳(8)</a></li>
+		<li><a href="###">漓江(16)</a></li>
+		<li><a href="###">呼伦贝尔(4)</a></li>
+		<li><a href="###">首尔(9)</a></li>
+		<li><a href="###">巴厘岛(15)</a></li>
+		<li><a href="###">土耳其(22)</a></li>
+		<li><a href="###">夏威夷(5)</a></li>
+		<li><a href="###">马尔代夫(9)</a></li>
+	</ul>
+</div>
+    </div>
+    <div class="hot sidebox">
+    <h3>热门旅游</h3>
+    <div class="figure">
+    <figure>
+    <img src="img/hot1.jpg" alt="曼谷-芭提雅6日游">
+    <figcaption>曼谷-芭提雅6日游</figcaption>
+</figure>
+<figure>
+    <img src="img/hot2.jpg" alt="马尔代夫双鱼6日游">
+    <figcaption>马尔代夫双鱼6日游</figcaption>
+</figure>
+<figure>
+    <img src="img/hot3.jpg" alt="海南双飞5日游">
+    <figcaption>海南双飞5日游</figcaption>
+</figure>
+    </div>
+    </div>
+    <div class="treasure sidebox">
+    <h3>旅游百宝箱</h3>
+    <div class="box">
+    <a href="" class="trea1">天气预报</a>
+    <a href="" class="trea2">火车票查询</a>
+    <a href="" class="trea3">航空查询</a>
+    <a href="" class="trea4">地铁线路查询</a>
+    </div>
+    </div>
+</aside>
+</div>
+
+	<footer id="footer">
+	<div class="top">
+	<div class="block left">
+	<h3>合作伙伴</h3>
+	<hr>
+	<ul>
+		<li>途牛旅游网</li>
+		<li>驴妈妈旅游网</li>
+		<li>携程旅游</li>
+		<li>中国青年旅行社</li>
+	</ul>
+	</div>
+	<div class="block middle">
+	<h3>旅游FAQ</h3>
+	<hr>
+	<ul>
+		<li>旅游合同签订方式？</li>
+		<li>儿童价是基于什么制定的？</li>
+		<li>旅游的线路品质怎么界定的？</li>
+		<li>单房差是什么？</li>
+		<li>旅游保险有那些种类？</li>
+	</ul>
+	</div>
+	<div class="block right">
+	<h3>联系方式</h3>
+	<hr>
+	<ul>
+		<li>微博：weibo.com/xuehua</li>
+        <li>邮件：xuehua@xuehua.com</li>
+        <li>地址：江苏盐城无名路123 号</li>
+	</ul>
+	</div>
+	</div>
+	<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
+	</footer>
+</body>
+</html>
