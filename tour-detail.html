@@ -228,26 +228,92 @@
 	}
 	.tour-notes {
 		background: var(--bg-primary);
-		padding: 24px;
+		padding: 16px 20px;
 		border-radius: var(--radius-lg);
 		box-shadow: var(--shadow-sm);
 	}
 	.tour-notes h4 {
-		font-size: 16px;
+		font-size: 14px;
 		color: var(--text-primary);
-		margin-bottom: 12px;
+		margin-bottom: 8px;
+		margin-top: 16px;
 		font-weight: 600;
 	}
+	.tour-notes h4:first-child {
+		margin-top: 0;
+	}
 	.tour-notes p {
-		line-height: 1.8;
-		margin-bottom: 10px;
+		line-height: 1.6;
+		margin-bottom: 6px;
+		font-size: 13px;
 	}
 	.tour-notes ul {
 		margin-left: 2em;
+		margin-bottom: 8px;
 	}
 	.tour-notes ul li {
-		line-height: 1.8;
+		line-height: 1.6;
 		list-style-type: disc;
+		font-size: 13px;
+	}
+	.compact-section {
+		margin-bottom: 15px;
+	}
+	.compact-section h3 {
+		font-size: 18px;
+		margin-bottom: 12px;
+	}
+	.feature-content {
+		display: flex;
+		gap: 30px;
+		align-items: flex-start;
+	}
+	.feature-text {
+		flex: 1;
+	}
+	.feature-images {
+		display: flex;
+		gap: 15px;
+		flex-shrink: 0;
+	}
+	.feature-images figure {
+		width: 120px;
+		text-align: center;
+		margin: 0;
+	}
+	.feature-images img {
+		width: 120px;
+		height: 80px;
+		object-fit: cover;
+		border-radius: var(--radius-md);
+		box-shadow: var(--shadow-sm);
+		transition: transform var(--transition-normal);
+	}
+	.feature-images img:hover {
+		transform: scale(1.05);
+	}
+	.feature-images figcaption {
+		font-size: 12px;
+		color: var(--text-secondary);
+		margin-top: 8px;
+	}
+	.cost-section {
+		display: flex;
+		gap: 30px;
+		align-items: flex-start;
+	}
+	.cost-text {
+		flex: 1;
+	}
+	.cost-image {
+		flex-shrink: 0;
+	}
+	.cost-image img {
+		width: 200px;
+		height: 150px;
+		object-fit: cover;
+		border-radius: var(--radius-md);
+		box-shadow: var(--shadow-md);
 	}
 	</style>
 </head>
@@ -365,7 +431,25 @@
 	
 	<div class="tour-section scroll-animate animate-delay-100">
 		<h3>线路特色</h3>
-		<p id="tour-features">包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券。全程精选优质景点，让您的泰国之旅精彩纷呈。专业导游全程陪同，为您提供最优质的服务。</p>
+		<div class="feature-content">
+			<div class="feature-text">
+				<p id="tour-features">包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券。全程精选优质景点，让您的泰国之旅精彩纷呈。专业导游全程陪同，为您提供最优质的服务。</p>
+			</div>
+			<div class="feature-images">
+				<figure>
+					<img src="img/tour7.jpg" alt="特色景点1">
+					<figcaption>豪华住宿</figcaption>
+				</figure>
+				<figure>
+					<img src="img/tour8.jpg" alt="特色景点2">
+					<figcaption>特色美食</figcaption>
+				</figure>
+				<figure>
+					<img src="img/tour9.jpg" alt="特色景点3">
+					<figcaption>精彩活动</figcaption>
+				</figure>
+			</div>
+		</div>
 	</div>
 	
 	<div class="tour-section scroll-animate animate-delay-100">
@@ -458,31 +542,45 @@
 	
 	<div class="tour-section scroll-animate animate-delay-200">
 		<h3>费用包含</h3>
-		<ul>
-			<li>杭州至曼谷往返国际机票及税费</li>
-			<li>行程所列酒店住宿（标准双人间）</li>
-			<li>行程内所列餐食（5早8正）</li>
-			<li>行程内所列景点大门票</li>
-			<li>当地空调旅游巴士</li>
-			<li>专业中文导游服务</li>
-			<li>旅行社责任险</li>
-			<li>赠送600元/成人自费券</li>
-		</ul>
+		<div class="cost-section">
+			<div class="cost-text">
+				<ul>
+					<li>杭州至曼谷往返国际机票及税费</li>
+					<li>行程所列酒店住宿（标准双人间）</li>
+					<li>行程内所列餐食（5早8正）</li>
+					<li>行程内所列景点大门票</li>
+					<li>当地空调旅游巴士</li>
+					<li>专业中文导游服务</li>
+					<li>旅行社责任险</li>
+					<li>赠送600元/成人自费券</li>
+				</ul>
+			</div>
+			<div class="cost-image">
+				<img src="img/tour1.jpg" alt="费用包含">
+			</div>
+		</div>
 	</div>
 	
 	<div class="tour-section scroll-animate animate-delay-300">
 		<h3>费用不含</h3>
-		<ul>
-			<li>护照费、签证费（如需代办）</li>
-			<li>单房差（如出现单男单女）</li>
-			<li>个人消费及自费项目</li>
-			<li>境外小费（建议全程200元/人）</li>
-			<li>旅游人身意外险（建议自行购买）</li>
-			<li>行程中未提及的其他费用</li>
-		</ul>
+		<div class="cost-section">
+			<div class="cost-text">
+				<ul>
+					<li>护照费、签证费（如需代办）</li>
+					<li>单房差（如出现单男单女）</li>
+					<li>个人消费及自费项目</li>
+					<li>境外小费（建议全程200元/人）</li>
+					<li>旅游人身意外险（建议自行购买）</li>
+					<li>行程中未提及的其他费用</li>
+				</ul>
+			</div>
+			<div class="cost-image">
+				<img src="img/tour2.jpg" alt="费用不含">
+			</div>
+		</div>
 	</div>
 	
-	<div class="tour-section scroll-animate animate-delay-400">
+	<div class="tour-section scroll-animate animate-delay-400 compact-section">
 		<h3>预订须知</h3>
 		<div class="tour-notes">
 			<h4>预订说明</h4>
