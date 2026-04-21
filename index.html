@@ -1,180 +1,326 @@
 <!DOCTYPE html>
 <html lang="zh-cn">
 <head>
-	<meta charset="UTF-8">
-	<title>首页--旅游网站</title>
-	<link rel="stylesheet" href="css/style.css">
-	<link rel="stylesheet" href="css/basic.css">
+    <meta charset="UTF-8">
+    <title>首页--旅游网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/basic.css">
 </head>
 <body>
 <header>
-	<nav id="nav">
-	<div id="logo"><img src="img/logo.png" alt=""></div> 
-	<ul>
-		<li class="active"><a href="index.html">首页</a></li>
-		<li><a href="informations.html">旅游资讯</a></li>
-		<li><a href="ticket.html">机票订购</a></li>
-		<li><a href="scenery.html">风景欣赏</a></li>
-		<li><a href="about.html">公司简介</a></li>
-	</ul>
-	</nav>
+    <nav id="nav">
+    <div id="logo"><img src="img/logo.png" alt=""></div> 
+    <ul>
+        <li class="active"><a href="index.html">首页</a></li>
+        <li><a href="informations.html">旅游资讯</a></li>
+        <li><a href="ticket.html">机票订购</a></li>
+        <li><a href="scenery.html">风景欣赏</a></li>
+        <li><a href="about.html">公司简介</a></li>
+    </ul>
+    </nav>
 </header>
 <div class="search">
-    <div class="center"></div>
-    <input class="input" type="text" placeholder="请输入陆游景点或城市">
-    <div class="button">搜索</div>
+    <div class="slider">
+        <div class="slider-slides">
+            <div class="slide active" style="background-image: url('img/search.jpg');">
+                <div class="slide-overlay">
+                    <h2>探索世界</h2>
+                    <p>发现令人惊叹的旅行目的地</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('img/tour1.jpg');">
+                <div class="slide-overlay">
+                    <h2>热带天堂</h2>
+                    <p>享受阳光、沙滩与海浪</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('img/tour5.jpg');">
+                <div class="slide-overlay">
+                    <h2>浪漫之旅</h2>
+                    <p>与心爱的人一起环游世界</p>
+                </div>
+            </div>
+        </div>
+        <div class="slider-arrow prev" onclick="prevSlide()"></div>
+        <div class="slider-arrow next" onclick="nextSlide()"></div>
+        <div class="slider-controls">
+            <div class="slider-dot active" onclick="goToSlide(0)"></div>
+            <div class="slider-dot" onclick="goToSlide(1)"></div>
+            <div class="slider-dot" onclick="goToSlide(2)"></div>
+        </div>
     </div>
+    <div class="search-box">
+        <div class="search-inner">
+            <input class="input" type="text" placeholder="请输入旅游景点或城市">
+            <div class="button">搜索</div>
+        </div>
+    </div>
+</div>
 <div class="tour">
-	<section class="news">
-	<h2>热门旅游</h2>
-	<p>国内旅游、国外旅游、自助旅游、自驾旅游、油轮签证、主题旅游等各种最新热门旅游推荐</p>
-	</section>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+    <div class="section-header">
+        <h2>热门旅游</h2>
+        <p class="section-subtitle">国内旅游、国外旅游、自助旅游、自驾旅游、油轮签证、主题旅游等各种最新热门旅游推荐</p>
+        <div class="section-divider"></div>
+    </div>
+    <div class="tour-grid">
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour1.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;曼谷-芭提雅6日游&gt;</strong>
+    <p class="tour-desc">包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券</p>
+    <div class="info">
+        <em class="sat">满意度 77%</em>
+        <span class="price">￥ <strong>2864</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">国内长线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour2.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;马尔代夫6日游&gt;</strong>
+    <p class="tour-desc">浪漫海岛之旅，享受蓝天白云沙滩，升级水上别墅，体验极致奢华</p>
+    <div class="info">
+        <em class="sat">满意度 95%</em>
+        <span class="price">￥ <strong>8864</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">出境长线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour3.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;海南双飞5日游&gt;</strong>
+    <p class="tour-desc">热带风情，三亚度假，蜈支洲岛潜水，亚龙湾沙滩，尽享阳光</p>
+    <div class="info">
+        <em class="sat">满意度 88%</em>
+        <span class="price">￥ <strong>2580</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">国内短线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour4.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;日本东京8日游&gt;</strong>
+    <p class="tour-desc">东京大阪双城记，富士山、温泉、和服体验，深度探索日本文化</p>
+    <div class="info">
+        <em class="sat">满意度 92%</em>
+        <span class="price">￥ <strong>7580</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">出境短线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour5.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;法瑞意德12日游&gt;</strong>
+    <p class="tour-desc">欧洲四国深度游，巴黎铁塔、瑞士雪山、意大利水城、德国城堡</p>
+    <div class="info">
+        <em class="sat">满意度 89%</em>
+        <span class="price">￥ <strong>12864</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">出境长线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour6.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;巴厘岛6日半自助游&gt;</strong>
+    <p class="tour-desc">蓝梦出海，独栋别墅，悦榕庄下午茶，纯玩无购物，度假首选</p>
+    <div class="info">
+        <em class="sat">满意度 91%</em>
+        <span class="price">￥ <strong>5680</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">出境短线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour7.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;塞舌尔迪拜9日游&gt;</strong>
+    <p class="tour-desc">一游两国，4晚塞舌尔海岛，2晚迪拜奢华，香港EK往返</p>
+    <div class="info">
+        <em class="sat">满意度 94%</em>
+        <span class="price">￥ <strong>15880</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">出境长线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour8.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;土耳其9日游&gt;</strong>
+    <p class="tour-desc">花样姐姐同款行程，热气球、棉花堡、蓝色清真寺，浪漫土耳其</p>
+    <div class="info">
+        <em class="sat">满意度 93%</em>
+        <span class="price">￥ <strong>7999</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">出境长线</div>
+    </a>
+    </figure>
+    <figure class="card">
+    <a href="tour-detail.html">
+        <div class="img-container">
+        <img src="img/tour9.jpg" alt="">
+        <div class="hover-overlay">
+            <span class="view-btn">查看详情</span>
+        </div>
+        </div>
+    <figcaption>
+    <strong class="title">&lt;日本大阪6日游&gt;</strong>
+    <p class="tour-desc">大阪京都箱根双飞，不走回头路，境外无自费，超值之旅</p>
+    <div class="info">
+        <em class="sat">满意度 87%</em>
+        <span class="price">￥ <strong>6580</strong> 起</span>
+    </div>
+    </figcaption>
+    <div class="type">出境短线</div>
+    </a>
+    </figure>
+    </div>
+</div>
+<footer id="footer">
+<div class="top">
+<div class="block left">
+<h3>合作伙伴</h3>
+<ul>
+    <li>途牛旅游网</li>
+    <li>驴妈妈旅游网</li>
+    <li>携程旅游</li>
+    <li>中国青年旅行社</li>
+</ul>
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+</div>
+<div class="block middle">
+<h3>旅游FAQ</h3>
+<ul>
+    <li>旅游合同签订方式？</li>
+    <li>儿童价是基于什么制定的？</li>
+    <li>旅游的线路品质怎么界定的？</li>
+    <li>单房差是什么？</li>
+    <li>旅游保险有那些种类？</li>
+</ul>
+</div>
+<div class="block right">
+<h3>联系方式</h3>
+<ul>
+    <li>微博：weibo.com/xuehua</li>
+    <li>邮件：xuehua@xuehua.com</li>
+    <li>地址：江苏盐城无名路123号</li>
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+</ul>
+</div>
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+</div>
+<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
+</footer>
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+const dots = document.querySelectorAll('.slider-dot');
+let autoSlideInterval;
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+function showSlide(index) {
+    if (index >= slides.length) currentSlide = 0;
+    else if (index < 0) currentSlide = slides.length - 1;
+    else currentSlide = index;
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+    slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === currentSlide);
+    });
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+    dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentSlide);
+    });
+}
 
-	</figcaption>
-	</figure>
-	<figure>
-	<img src="img/tour1.jpg" alt="">
-	<figcaption>
-	<strong class="title"> &lt;曼谷-芭提雅6日游&gt;</strong> 包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券
-	<div class="info">
-	    <em class="sat">满意度 77%</em>
-		<span class="price">￥ <strong>2864</strong> 起</span>
-	</div>
-	<div class="type">国内长线</div>
+function nextSlide() {
+    showSlide(currentSlide + 1);
+    resetAutoSlide();
+}
 
-	</figcaption>
-	</figure>
-	</div>
-	<footer id="footer">
-	<div class="top">
-	<div class="block left">
-	<h3>合作伙伴</h3>
-	<hr>
-	<ul>
-		<li>途牛旅游网</li>
-		<li>驴妈妈旅游网</li>
-		<li>携程旅游</li>
-		<li>中国去青年旅行社</li>
-	</ul>
+function prevSlide() {
+    showSlide(currentSlide - 1);
+    resetAutoSlide();
+}
 
-	</div>
-	<div class="block middle">
-	<h3>旅游FAQ</h3>
-	<hr>
-	<ul>
-		<li>旅游合同签订方式？</li>
-		<li>儿童价是基于什么制定的？</li>
-		<li>旅游的线路品质怎么界定的？</li>
-		<li>单房差是什么？</li>
-		<li>旅游保险有那些种类？</li>
-	</ul>
-	</div>
-	<div class="block right">
-	<h3>联系方式</h3>
-	<hr>
-	<ul>
-		<li>微博：weibo.com/xuehua</li>
-		<li>邮件：xuehua@xuehua.com</li>
-		<li>地址：江苏盐城无名路123 号</li>
+function goToSlide(index) {
+    showSlide(index);
+    resetAutoSlide();
+}
 
-	</ul>
-	</div>
-	
-	</div>
-	<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
-	</footer>
+function startAutoSlide() {
+    autoSlideInterval = setInterval(() => {
+        nextSlide();
+    }, 4000);
+}
+
+function resetAutoSlide() {
+    clearInterval(autoSlideInterval);
+    startAutoSlide();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    startAutoSlide();
+});
+</script>
 </body>
 </html>
