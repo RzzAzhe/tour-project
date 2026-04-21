@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+	<meta charset="UTF-8">
+	<title>旅游详情--旅游网站</title>
+	<link rel="stylesheet" href="css/column.css">
+	<link rel="stylesheet" href="css/basic.css">
+	<style>
+	.tour-detail {
+		width: 900px;
+		margin: 0 auto;
+		color: #666;
+	}
+	.tour-detail h2 {
+		font-size: 32px;
+		font-weight: normal;
+		color: #333;
+		border-bottom: 1px dashed #ccc;
+		padding: 0 0 15px 0;
+		margin-bottom: 20px;
+	}
+	.tour-info {
+		background: #fafafa;
+		padding: 20px;
+		margin-bottom: 20px;
+		border-radius: 5px;
+	}
+	.tour-info .price-info {
+		text-align: center;
+		margin-bottom: 20px;
+	}
+	.tour-info .price-info .current-price {
+		font-size: 36px;
+		color: #f60;
+		font-weight: bold;
+	}
+	.tour-info .price-info .original-price {
+		font-size: 20px;
+		color: #999;
+		text-decoration: line-through;
+		margin-left: 15px;
+	}
+	.tour-info .price-info .discount {
+		background: #f60;
+		color: #fff;
+		padding: 3px 8px;
+		border-radius: 3px;
+		font-size: 14px;
+		margin-left: 10px;
+	}
+	.tour-info .details {
+		display: flex;
+		flex-wrap: wrap;
+	}
+	.tour-info .details .detail-item {
+		width: 50%;
+		padding: 10px 0;
+		font-size: 16px;
+	}
+	.tour-info .details .detail-item strong {
+		color: #333;
+		margin-right: 10px;
+	}
+	.tour-booking {
+		background: #fafafa;
+		padding: 20px;
+		margin-bottom: 20px;
+		border-radius: 5px;
+		text-align: center;
+	}
+	.tour-booking .book-button {
+		display: inline-block;
+		width: 200px;
+		height: 50px;
+		line-height: 50px;
+		background: #f80;
+		color: #fff;
+		font-size: 20px;
+		border-radius: 5px;
+		text-decoration: none;
+		transition: all 0.3s ease;
+	}
+	.tour-booking .book-button:hover {
+		background: #f90;
+		transform: scale(1.02);
+	}
+	.tour-section {
+		margin-bottom: 30px;
+	}
+	.tour-section h3 {
+		font-size: 24px;
+		font-weight: normal;
+		color: #333;
+		margin-bottom: 15px;
+		padding-left: 10px;
+		border-left: 3px solid #458b00;
+	}
+	.tour-section p {
+		line-height: 2;
+		text-indent: 2em;
+		margin-bottom: 15px;
+	}
+	.tour-section ul {
+		margin-left: 2em;
+		margin-bottom: 15px;
+	}
+	.tour-section ul li {
+		line-height: 2;
+		list-style-type: disc;
+	}
+	.tour-itinerary {
+		background: #fafafa;
+		padding: 20px;
+		margin-bottom: 20px;
+		border-radius: 5px;
+	}
+	.tour-itinerary .day {
+		margin-bottom: 20px;
+		padding-bottom: 20px;
+		border-bottom: 1px dashed #ccc;
+	}
+	.tour-itinerary .day:last-child {
+		margin-bottom: 0;
+		padding-bottom: 0;
+		border-bottom: none;
+	}
+	.tour-itinerary .day h4 {
+		font-size: 18px;
+		color: #458b00;
+		margin-bottom: 10px;
+	}
+	.tour-itinerary .day p {
+		line-height: 1.8;
+		text-indent: 2em;
+	}
+	.tour-images {
+		margin-bottom: 30px;
+	}
+	.tour-images .image-grid {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+	.tour-images .image-grid figure {
+		width: 280px;
+		border: 1px solid #ccc;
+		border-radius: 5px;
+		padding: 5px;
+		text-align: center;
+	}
+	.tour-images .image-grid img {
+		width: 100%;
+		height: 180px;
+		object-fit: cover;
+		border-radius: 3px;
+	}
+	.tour-images .image-grid figcaption {
+		padding: 5px 0;
+		font-size: 14px;
+		color: #666;
+	}
+	.tour-notes {
+		background: #fafafa;
+		padding: 20px;
+		border-radius: 5px;
+	}
+	.tour-notes h4 {
+		font-size: 18px;
+		color: #333;
+		margin-bottom: 10px;
+	}
+	.tour-notes p {
+		line-height: 1.8;
+		margin-bottom: 10px;
+	}
+	.tour-notes ul {
+		margin-left: 2em;
+	}
+	.tour-notes ul li {
+		line-height: 1.8;
+		list-style-type: disc;
+	}
+	</style>
+</head>
+<body>
+<header>
+	<nav id="nav">
+	<div id="logo"><img src="img/logo.png" alt=""></div> 
+	<ul>
+		<li><a href="index.html">首页</a></li>
+		<li class="active"><a href="informations.html">旅游资讯</a></li>
+		<li><a href="ticket.html">机票订购</a></li>
+		<li><a href="scenery.html">风景欣赏</a></li>
+        <li><a href="about.html">公司简介</a></li>
+	</ul>
+	</nav>
+</header>
+<div id="headline">
+    <div class="headline">
+    <hgroup>
+        <h2>旅游详情</h2>
+        <p>详细介绍旅游线路、价格、行程安排等信息</p>
+        </hgroup>
+    </div>
+</div>
+<div id="container">
+<article class="tour-detail">
+	<h2 id="tour-title">曼谷-芭提雅6日游</h2>
+	
+	<div class="tour-images">
+		<div class="image-grid">
+			<figure>
+				<img src="img/tour1.jpg" alt="曼谷-芭提雅6日游">
+				<figcaption>曼谷大皇宫</figcaption>
+			</figure>
+			<figure>
+				<img src="img/tour2.jpg" alt="曼谷-芭提雅6日游">
+				<figcaption>芭提雅海滩</figcaption>
+			</figure>
+			<figure>
+				<img src="img/tour3.jpg" alt="曼谷-芭提雅6日游">
+				<figcaption>泰国特色表演</figcaption>
+			</figure>
+		</div>
+	</div>
+	
+	<div class="tour-info">
+		<div class="price-info">
+			<span class="current-price">¥<strong id="tour-price">2864</strong>起</span>
+			<span class="original-price" id="tour-original-price">¥3980</span>
+			<span class="discount" id="tour-discount">4.7折</span>
+		</div>
+		<div class="details">
+			<div class="detail-item">
+				<strong>出发城市：</strong><span id="tour-departure">杭州</span>
+			</div>
+			<div class="detail-item">
+				<strong>目的地：</strong><span id="tour-destination">泰国曼谷、芭提雅</span>
+			</div>
+			<div class="detail-item">
+				<strong>行程天数：</strong><span id="tour-days">6天5晚</span>
+			</div>
+			<div class="detail-item">
+				<strong>满意度：</strong><span id="tour-satisfaction">77%</span>
+			</div>
+			<div class="detail-item">
+				<strong>交通方式：</strong><span id="tour-transport">春秋航空，无需转机</span>
+			</div>
+			<div class="detail-item">
+				<strong>旅游类型：</strong><span id="tour-type">国内长线</span>
+			</div>
+			<div class="detail-item">
+				<strong>出发日期：</strong><span id="tour-dates">11/01、11/03、11/08...</span>
+			</div>
+			<div class="detail-item">
+				<strong>截止日期：</strong><span id="tour-deadline">2015-10-10</span>
+			</div>
+		</div>
+	</div>
+	
+	<div class="tour-booking">
+		<a href="#" class="book-button">立即抢购</a>
+	</div>
+	
+	<div class="tour-section">
+		<h3>线路特色</h3>
+		<p id="tour-features">包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券。全程精选优质景点，让您的泰国之旅精彩纷呈。专业导游全程陪同，为您提供最优质的服务。</p>
+	</div>
+	
+	<div class="tour-section">
+		<h3>行程安排</h3>
+		<div class="tour-itinerary">
+			<div class="day">
+				<h4>第一天：杭州 → 曼谷</h4>
+				<p>指定时间在杭州萧山国际机场集合，搭乘国际航班飞往泰国首都曼谷，抵达后专车接机，送往酒店休息，调整时差，准备迎接精彩的旅程。</p>
+			</div>
+			<div class="day">
+				<h4>第二天：曼谷市区游览</h4>
+				<p>早餐后，前往参观泰国最具代表性的名胜古迹【大皇宫】，它是历代王宫保存最完美、规模最大、最有民族特色的王宫。随后参观【玉佛寺】，寺内供奉着泰国的国宝"玉佛"。午餐后前往【五世皇柚木行宫】，这是世界上最大的金色柚木建筑。</p>
+			</div>
+			<div class="day">
+				<h4>第三天：曼谷 → 芭提雅</h4>
+				<p>早餐后，前往【珠宝中心】欣赏享誉世界的泰国著名红蓝宝石。随后前往【皮革展示中心】。午餐后乘车前往海滨度假胜地芭提雅，抵达后前往【热带水果园】，品尝各种时令水果。晚餐后可自由漫步芭提雅海滩。</p>
+			</div>
+			<div class="day">
+				<h4>第四天：芭提雅海岛一日游</h4>
+				<p>早餐后，搭乘快艇前往【格兰岛】，在岛上您可自费参加各项水上活动：降落伞、水上摩托艇、香蕉船等。午餐享用岛上海鲜餐。下午返回芭提雅，前往【东芭乐园】，观赏民俗表演、大象表演。</p>
+			</div>
+			<div class="day">
+				<h4>第五天：芭提雅 → 曼谷</h4>
+				<p>早餐后，前往【金佛寺】参拜泰国著名的四面佛，为家人朋友祈福。随后前往【土特产店】购买伴手礼。午餐后乘车返回曼谷，途中经过【毒蛇研究中心】，观赏人蛇表演。晚餐后可自由活动。</p>
+			</div>
+			<div class="day">
+				<h4>第六天：曼谷 → 杭州</h4>
+				<p>早餐后，前往【KING POWER免税店】自由购物，这里有各类国际品牌商品。午餐后专车送往曼谷国际机场，搭乘国际航班返回杭州，结束愉快的泰国之旅！</p>
+			</div>
+		</div>
+	</div>
+	
+	<div class="tour-section">
+		<h3>费用包含</h3>
+		<ul>
+			<li>杭州至曼谷往返国际机票及税费</li>
+			<li>行程所列酒店住宿（标准双人间）</li>
+			<li>行程内所列餐食（5早8正）</li>
+			<li>行程内所列景点大门票</li>
+			<li>当地空调旅游巴士</li>
+			<li>专业中文导游服务</li>
+			<li>旅行社责任险</li>
+			<li>赠送600元/成人自费券</li>
+		</ul>
+	</div>
+	
+	<div class="tour-section">
+		<h3>费用不含</h3>
+		<ul>
+			<li>护照费、签证费（如需代办）</li>
+			<li>单房差（如出现单男单女）</li>
+			<li>个人消费及自费项目</li>
+			<li>境外小费（建议全程200元/人）</li>
+			<li>旅游人身意外险（建议自行购买）</li>
+			<li>行程中未提及的其他费用</li>
+		</ul>
+	</div>
+	
+	<div class="tour-section">
+		<h3>预订须知</h3>
+		<div class="tour-notes">
+			<h4>预订说明</h4>
+			<p>1. 请在预订前仔细阅读本行程，确保您的身体状况适合参加本次旅行。</p>
+			<p>2. 请确保您的护照有效期在6个月以上（以回国日期计算），并有足够的空白签证页。</p>
+			<p>3. 儿童价标准：2-12岁儿童不占床含早餐，其余服务标准同成人；12岁以上儿童必须占床，价格同成人。</p>
+			
+			<h4>退改政策</h4>
+			<ul>
+				<li>出发前30天以上取消，收取订单总额10%的违约金</li>
+				<li>出发前15-29天取消，收取订单总额30%的违约金</li>
+				<li>出发前7-14天取消，收取订单总额50%的违约金</li>
+				<li>出发前4-6天取消，收取订单总额70%的违约金</li>
+				<li>出发前1-3天取消，收取订单总额90%的违约金</li>
+				<li>出发当天取消，收取订单总额100%的违约金</li>
+			</ul>
+			
+			<h4>温馨提示</h4>
+			<p>1. 泰国属于热带季风气候，全年分为热、雨、凉三季，建议携带轻便、透气的衣物。</p>
+			<p>2. 进入泰国寺庙需着装整齐，不能穿短裤、短裙、拖鞋。</p>
+			<p>3. 泰国时间比北京时间晚1小时，请在出发前调整好时差。</p>
+			<p>4. 建议携带常用药品，如晕车药、感冒药、肠胃药等。</p>
+			<p>5. 本行程由雪花旅行社赞助提供，品质保障，放心出行。</p>
+		</div>
+	</div>
+</article>
+<aside class="sidebar">
+    <div class="recommend sidebox">
+    <h3>景点推荐</h3>
+    <div class="tag">
+    <ul>
+		<li><a href="###">曼谷(12)</a></li>
+		<li><a href="###">东京(5)</a></li>
+		<li><a href="###">西双版纳(8)</a></li>
+		<li><a href="###">漓江(16)</a></li>
+		<li><a href="###">呼伦贝尔(4)</a></li>
+		<li><a href="###">首尔(9)</a></li>
+		<li><a href="###">巴厘岛(15)</a></li>
+		<li><a href="###">土耳其(22)</a></li>
+		<li><a href="###">夏威夷(5)</a></li>
+		<li><a href="###">巴厘岛(11)</a></li>
+		<li><a href="###">毛里求斯(7)</a></li>
+		<li><a href="###">吉普岛(4)</a></li>
+		<li><a href="###">希腊(18)</a></li>
+		<li><a href="###">法瑞意(8)</a></li>
+		<li><a href="###">马尔代夫(9)</a></li>
+		<li><a href="###">新西兰(16)</a></li>
+		<li><a href="###">埃及(11)</a></li>
+		<li><a href="###">迪拜(14)</a></li>
+		<li><a href="###">斯里兰卡(7)</a></li>
+		<li><a href="###">麦哈顿(3)</a></li>
+		<li><a href="###">大阪(15)</a></li>
+	</ul>
+</div>
+    </div>
+    <div class="hot sidebox">
+    <h3>热门旅游</h3>
+    <div class="figure">
+    <figure>
+    <img src="img/hot1.jpg" alt="曼谷-芭提雅6日游">
+    <figcaption>曼谷-芭提雅6日游</figcaption>
+</figure>
+<figure>
+    <img src="img/hot2.jpg" alt="马尔代夫双鱼6日游">
+    <figcaption>马尔代夫双鱼6日游</figcaption>
+</figure>
+<figure>
+    <img src="img/hot3.jpg" alt="海南双飞5日游">
+    <figcaption>海南双飞5日游</figcaption>
+</figure>
+<figure>
+    <img src="img/hot4.jpg" alt="富山大阪东京8日游">
+    <figcaption>富山大阪东京8日游</figcaption>
+</figure>
+    </div>
+    </div>
+    <div class="treasure sidebox">
+    <h3>旅游百宝箱</h3>
+    <div class="box">
+    <a href="" class="trea1">天气预报</a>
+    <a href="" class="trea2">火车票查询</a>
+    <a href="" class="trea3">航空查询</a>
+    <a href="" class="trea4">地铁线路查询</a>
+    </div>
+    </div>
+</aside>
+</div>
+
+	<footer id="footer">
+	<div class="top">
+	<div class="block left">
+	<h3>合作伙伴</h3>
+	<hr>
+	<ul>
+		<li>途牛旅游网</li>
+		<li>驴妈妈旅游网</li>
+		<li>携程旅游</li>
+		<li>中国去青年旅行社</li>
+	</ul>
+
+	</div>
+	<div class="block middle">
+	<h3>旅游FAQ</h3>
+	<hr>
+	<ul>
+		<li>旅游合同签订方式？</li>
+		<li>儿童价是基于什么制定的？</li>
+		<li>旅游的线路品质怎么界定的？</li>
+		<li>单房差是什么？</li>
+		<li>旅游保险有那些种类？</li>
+	</ul>
+	</div>
+	<div class="block right">
+	<h3>联系方式</h3>
+	<hr>
+	<ul>
+		<li>微博：weibo.com/xuehua</li>
+        <li>邮件：xuehua@xuehua.com</li>
+        <li>地址：江苏盐城无名路123 号</li>
+	</ul>
+	</div>
+	
+	</div>
+	<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
+	</footer>
+</body>
+</html>
