@@ -522,26 +522,26 @@
     <h3>保障服务</h3>
     <div class="tag">
     <ul>
-		<li><a href="###">旅游保险</a></li>
-		<li><a href="###">紧急救援</a></li>
-		<li><a href="###">退改政策</a></li>
-		<li><a href="###">行程保障</a></li>
-		<li><a href="###">安全须知</a></li>
+		<li><a href="#" onclick="alert('旅游保险：每位游客赠送保额50万元旅游意外险，包含意外伤害、医疗、紧急救援等。'); return false;">旅游保险</a></li>
+		<li><a href="#" onclick="alert('紧急救援：提供24小时紧急救援服务，国内热线400-888-8888，境外救援+86-21-88888888。'); return false;">紧急救援</a></li>
+		<li><a href="#" onclick="alert('退改政策：出发前30天以上取消全额退款，15-29天退款90%，7-14天退款70%，4-6天退款50%，1-3天退款10%。'); return false;">退改政策</a></li>
+		<li><a href="#" onclick="alert('行程保障：所有行程提前7天确认，航班延误自动保护，天气原因取消全额退款。'); return false;">行程保障</a></li>
+		<li><a href="#" onclick="alert('安全须知：请提前了解目的地法律法规，随身携带身份证件，注意个人财物安全。'); return false;">安全须知</a></li>
 	</ul>
 </div>
     </div>
     <div class="hot sidebox">
     <h3>热门旅游</h3>
     <div class="figure">
-    <figure>
+    <figure data-tour-id="1">
     <img src="img/hot1.jpg" alt="曼谷-芭提雅6日游">
     <figcaption>曼谷-芭提雅6日游</figcaption>
 </figure>
-<figure>
+<figure data-tour-id="2">
     <img src="img/hot2.jpg" alt="马尔代夫双鱼6日游">
     <figcaption>马尔代夫双鱼6日游</figcaption>
 </figure>
-<figure>
+<figure data-tour-id="3">
     <img src="img/hot3.jpg" alt="海南双飞5日游">
     <figcaption>海南双飞5日游</figcaption>
 </figure>
@@ -550,10 +550,10 @@
     <div class="treasure sidebox">
     <h3>旅游百宝箱</h3>
     <div class="box">
-    <a href="" class="trea1">天气预报</a>
-    <a href="" class="trea2">出行须知</a>
-    <a href="" class="trea3">签证办理</a>
-    <a href="" class="trea4">联系客服</a>
+    <a href="https://www.weather.com.cn/" target="_blank" class="trea1">天气预报</a>
+    <a href="#" class="trea2" onclick="alert('出行须知：请提前7天预定，确保护照有效期6个月以上，准备好相关证件。'); return false;">出行须知</a>
+    <a href="#" class="trea3" onclick="alert('签证办理：请提前15天准备签证材料，不同国家要求不同，请咨询客服。'); return false;">签证办理</a>
+    <a href="#" class="trea4" onclick="alert('联系客服：400-888-8888 或 service@xuehua.com'); return false;">联系客服</a>
     </div>
     </div>
 </aside>
@@ -604,6 +604,16 @@
 				if (i !== item) i.classList.remove('active');
 			});
 			item.classList.toggle('active');
+		});
+	});
+
+	const hotFigures = document.querySelectorAll('.hot sidebox .figure figure');
+	hotFigures.forEach(figure => {
+		figure.addEventListener('click', function() {
+			const tourId = this.getAttribute('data-tour-id');
+			if (tourId) {
+				window.location.href = 'tour-detail.html?id=' + tourId;
+			}
 		});
 	});
 	</script>

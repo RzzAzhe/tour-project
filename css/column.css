@@ -304,17 +304,23 @@ hgroup {
 
 .sidebox .figure {
     width: 100%;
-    text-align: center;
     padding: 16px 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    justify-items: center;
 }
 
 .figure figure {
-    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 8px;
     border-radius: var(--radius-md);
     transition: all var(--transition-normal);
     cursor: pointer;
-    margin: 8px;
+    margin: 0;
+    width: 100%;
 }
 
 .figure figure:hover {
@@ -333,6 +339,12 @@ hgroup {
     color: var(--text-secondary);
     font-size: 14px;
     margin-top: 8px;
+    text-align: center;
+    line-height: 1.4;
+    width: 140px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .box {
@@ -345,8 +357,6 @@ hgroup {
 .box a {
     width: 100%;
     height: 48px;
-    line-height: 48px;
-    text-indent: 40px;
     font-size: 14px;
     display: flex;
     align-items: center;
@@ -357,6 +367,9 @@ hgroup {
     transition: all var(--transition-normal);
     position: relative;
     padding-left: 48px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .box a::before {

@@ -499,23 +499,23 @@
     <h3>热门目的地</h3>
     <div class="tag">
     <ul>
-		<li><a href="###">曼谷(12)</a></li>
-		<li><a href="###">东京(5)</a></li>
-		<li><a href="###">三亚(8)</a></li>
-		<li><a href="###">马尔代夫(9)</a></li>
-		<li><a href="###">巴厘岛(15)</a></li>
-		<li><a href="###">欧洲(22)</a></li>
+		<li><a href="tour-detail.html?id=1">曼谷(12)</a></li>
+		<li><a href="tour-detail.html?id=4">东京(5)</a></li>
+		<li><a href="tour-detail.html?id=3">三亚(8)</a></li>
+		<li><a href="tour-detail.html?id=2">马尔代夫(9)</a></li>
+		<li><a href="tour-detail.html?id=6">巴厘岛(15)</a></li>
+		<li><a href="tour-detail.html?id=5">欧洲(22)</a></li>
 	</ul>
 </div>
     </div>
     <div class="hot sidebox">
     <h3>热门旅游</h3>
     <div class="figure">
-    <figure>
+    <figure data-tour-id="1">
     <img src="img/hot1.jpg" alt="曼谷-芭提雅6日游">
     <figcaption>曼谷-芭提雅6日游</figcaption>
 </figure>
-<figure>
+<figure data-tour-id="2">
     <img src="img/hot2.jpg" alt="马尔代夫双鱼6日游">
     <figcaption>马尔代夫双鱼6日游</figcaption>
 </figure>
@@ -524,10 +524,10 @@
     <div class="treasure sidebox">
     <h3>预定帮助</h3>
     <div class="box">
-    <a href="" class="trea1">预定须知</a>
-    <a href="" class="trea2">退改政策</a>
-    <a href="" class="trea3">常见问题</a>
-    <a href="" class="trea4">联系客服</a>
+    <a href="#" class="trea1" onclick="alert('预定须知：请提前7天预定，确保护照有效期6个月以上。'); return false;">预定须知</a>
+    <a href="#" class="trea2" onclick="alert('退改政策：出发前30天以上取消全额退款，15-29天退款90%，7-14天退款70%。'); return false;">退改政策</a>
+    <a href="#" class="trea3" onclick="alert('常见问题：请查看首页旅游FAQ或联系客服。'); return false;">常见问题</a>
+    <a href="#" class="trea4" onclick="alert('联系客服：400-888-8888 或 service@xuehua.com'); return false;">联系客服</a>
     </div>
     </div>
 </aside>
@@ -617,6 +617,16 @@
 
 	const today = new Date().toISOString().split('T')[0];
 	dateInput.setAttribute('min', today);
+
+	const hotFigures = document.querySelectorAll('.hot sidebox .figure figure');
+	hotFigures.forEach(figure => {
+		figure.addEventListener('click', function() {
+			const tourId = this.getAttribute('data-tour-id');
+			if (tourId) {
+				window.location.href = 'tour-detail.html?id=' + tourId;
+			}
+		});
+	});
 	</script>
 </body>
 </html>

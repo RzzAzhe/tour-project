@@ -374,46 +374,46 @@
     <h3>景点推荐</h3>
     <div class="tag">
     <ul>
-		<li><a href="###">曼谷(12)</a></li>
-		<li><a href="###">东京(5)</a></li>
-		<li><a href="###">西双版纳(8)</a></li>
-		<li><a href="###">漓江(16)</a></li>
-		<li><a href="###">呼伦贝尔(4)</a></li>
-		<li><a href="###">首尔(9)</a></li>
-		<li><a href="###">巴厘岛(15)</a></li>
-		<li><a href="###">土耳其(22)</a></li>
-		<li><a href="###">夏威夷(5)</a></li>
-		<li><a href="###">巴厘岛(11)</a></li>
-		<li><a href="###">毛里求斯(7)</a></li>
-		<li><a href="###">吉普岛(4)</a></li>
-		<li><a href="###">希腊(18)</a></li>
-		<li><a href="###">法瑞意(8)</a></li>
-		<li><a href="###">马尔代夫(9)</a></li>
-		<li><a href="###">新西兰(16)</a></li>
-		<li><a href="###">埃及(11)</a></li>
-		<li><a href="###">迪拜(14)</a></li>
-		<li><a href="###">斯里兰卡(7)</a></li>
-		<li><a href="###">麦哈顿(3)</a></li>
-		<li><a href="###">大阪(15)</a></li>
+		<li><a href="tour-detail.html?id=1">曼谷(12)</a></li>
+		<li><a href="tour-detail.html?id=4">东京(5)</a></li>
+		<li><a href="tour-detail.html?id=3">西双版纳(8)</a></li>
+		<li><a href="tour-detail.html?id=3">漓江(16)</a></li>
+		<li><a href="tour-detail.html?id=3">呼伦贝尔(4)</a></li>
+		<li><a href="tour-detail.html?id=6">首尔(9)</a></li>
+		<li><a href="tour-detail.html?id=6">巴厘岛(15)</a></li>
+		<li><a href="tour-detail.html?id=8">土耳其(22)</a></li>
+		<li><a href="tour-detail.html?id=2">夏威夷(5)</a></li>
+		<li><a href="tour-detail.html?id=6">巴厘岛(11)</a></li>
+		<li><a href="tour-detail.html?id=7">毛里求斯(7)</a></li>
+		<li><a href="tour-detail.html?id=6">吉普岛(4)</a></li>
+		<li><a href="tour-detail.html?id=5">希腊(18)</a></li>
+		<li><a href="tour-detail.html?id=5">法瑞意(8)</a></li>
+		<li><a href="tour-detail.html?id=2">马尔代夫(9)</a></li>
+		<li><a href="tour-detail.html?id=7">新西兰(16)</a></li>
+		<li><a href="tour-detail.html?id=7">埃及(11)</a></li>
+		<li><a href="tour-detail.html?id=7">迪拜(14)</a></li>
+		<li><a href="tour-detail.html?id=7">斯里兰卡(7)</a></li>
+		<li><a href="tour-detail.html?id=5">麦哈顿(3)</a></li>
+		<li><a href="tour-detail.html?id=9">大阪(15)</a></li>
 	</ul>
 </div>
     </div>
     <div class="hot sidebox">
     <h3>热门旅游</h3>
     <div class="figure">
-    <figure>
+    <figure data-tour-id="1">
     <img src="img/hot1.jpg" alt="曼谷-芭提雅6日游">
     <figcaption>曼谷-芭提雅6日游</figcaption>
 </figure>
-<figure>
+<figure data-tour-id="2">
     <img src="img/hot2.jpg" alt="马尔代夫双鱼6日游">
     <figcaption>马尔代夫双鱼6日游</figcaption>
 </figure>
-<figure>
+<figure data-tour-id="3">
     <img src="img/hot3.jpg" alt="海南双飞5日游">
     <figcaption>海南双飞5日游</figcaption>
 </figure>
-<figure>
+<figure data-tour-id="4">
     <img src="img/hot4.jpg" alt="富山大阪东京8日游">
     <figcaption>富山大阪东京8日游</figcaption>
 </figure>
@@ -422,10 +422,10 @@
     <div class="treasure sidebox">
     <h3>旅游百宝箱</h3>
     <div class="box">
-    <a href="" class="trea1">天气预报</a>
-    <a href="" class="trea2">火车票查询</a>
-    <a href="" class="trea3">航空查询</a>
-    <a href="" class="trea4">地铁线路查询</a>
+    <a href="https://www.weather.com.cn/" target="_blank" class="trea1">天气预报</a>
+    <a href="https://www.12306.cn/" target="_blank" class="trea2">火车票查询</a>
+    <a href="https://www.ctrip.com/" target="_blank" class="trea3">航空查询</a>
+    <a href="https://map.baidu.com/" target="_blank" class="trea4">地铁线路查询</a>
     </div>
     </div>
 </aside>
@@ -468,5 +468,308 @@
 	</div>
 	<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
 	</footer>
+
+	<script>
+	const tourData = [
+		{
+			id: 1,
+			title: '曼谷-芭提雅6日游',
+			city: '曼谷',
+			cityOther: '芭提雅',
+			price: 2864,
+			originalPrice: 3980,
+			satisfaction: 77,
+			type: '国内长线',
+			departure: '杭州',
+			destination: '泰国曼谷、芭提雅',
+			days: '6天5晚',
+			transport: '春秋航空，无需转机',
+			keywords: ['曼谷', '芭提雅', '泰国', '东南亚', '海岛'],
+			img: 'img/tour1.jpg',
+			desc: '包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券',
+			features: '包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券。全程精选优质景点，让您的泰国之旅精彩纷呈。专业导游全程陪同，为您提供最优质的服务。',
+			itinerary: [
+				{ day: '第一天：杭州 → 曼谷', content: '指定时间在杭州萧山国际机场集合，搭乘国际航班飞往泰国首都曼谷，抵达后专车接机，送往酒店休息，调整时差，准备迎接精彩的旅程。' },
+				{ day: '第二天：曼谷市区游览', content: '早餐后，前往参观泰国最具代表性的名胜古迹【大皇宫】，它是历代王宫保存最完美、规模最大、最有民族特色的王宫。随后参观【玉佛寺】，寺内供奉着泰国的国宝"玉佛"。午餐后前往【五世皇柚木行宫】，这是世界上最大的金色柚木建筑。' },
+				{ day: '第三天：曼谷 → 芭提雅', content: '早餐后，前往【珠宝中心】欣赏享誉世界的泰国著名红蓝宝石。随后前往【皮革展示中心】。午餐后乘车前往海滨度假胜地芭提雅，抵达后前往【热带水果园】，品尝各种时令水果。晚餐后可自由漫步芭提雅海滩。' },
+				{ day: '第四天：芭提雅海岛一日游', content: '早餐后，搭乘快艇前往【格兰岛】，在岛上您可自费参加各项水上活动：降落伞、水上摩托艇、香蕉船等。午餐享用岛上海鲜餐。下午返回芭提雅，前往【东芭乐园】，观赏民俗表演、大象表演。' },
+				{ day: '第五天：芭提雅 → 曼谷', content: '早餐后，前往【金佛寺】参拜泰国著名的四面佛，为家人朋友祈福。随后前往【土特产店】购买伴手礼。午餐后乘车返回曼谷，途中经过【毒蛇研究中心】，观赏人蛇表演。晚餐后可自由活动。' },
+				{ day: '第六天：曼谷 → 杭州', content: '早餐后，前往【KING POWER免税店】自由购物，这里有各类国际品牌商品。午餐后专车送往曼谷国际机场，搭乘国际航班返回杭州，结束愉快的泰国之旅！' }
+			]
+		},
+		{
+			id: 2,
+			title: '马尔代夫6日游',
+			city: '马尔代夫',
+			price: 8864,
+			originalPrice: 12800,
+			satisfaction: 95,
+			type: '出境长线',
+			departure: '上海',
+			destination: '马尔代夫',
+			days: '6天4晚',
+			transport: '新加坡航空，马累转机',
+			keywords: ['马尔代夫', '马代', '海岛', '蜜月', '度假'],
+			img: 'img/tour2.jpg',
+			desc: '浪漫海岛之旅，享受蓝天白云沙滩，升级水上别墅，体验极致奢华',
+			features: '浪漫海岛之旅，享受蓝天白云沙滩，升级水上别墅，体验极致奢华。马尔代夫被誉为"上帝抛洒人间的项链"，是蜜月旅行和度假的首选目的地。清澈的海水、细软的沙滩、奢华的水上别墅，让您尽享浪漫时光。',
+			itinerary: [
+				{ day: '第一天：上海 → 马累', content: '晚上于上海浦东国际机场集合，搭乘新加坡航空飞往马累，经新加坡转机。夜宿飞机上，期待精彩的马尔代夫之旅。' },
+				{ day: '第二天：马累 → 度假村', content: '清晨抵达马累国际机场，办理入境手续后，搭乘快艇/水上飞机前往度假村。抵达后入住酒店，稍作休息，开始您的马尔代夫浪漫之旅。下午可在沙滩漫步或浮潜。' },
+				{ day: '第三天：自由活动', content: '全天自由活动。您可以：1) 参加浮潜或深潜，探索海底世界；2) 享受SPA水疗；3) 参加日落巡航；4) 或只是在沙滩上享受阳光。度假村提供各种活动，您可以根据兴趣选择。' },
+				{ day: '第四天：自由活动', content: '全天自由活动。建议参加出海浮潜一日游，前往珊瑚礁观赏多彩的热带鱼和美丽的珊瑚。也可以选择海钓、独木舟、风帆等水上活动。' },
+				{ day: '第五天：自由活动 → 马累', content: '上午继续享受度假村的悠闲时光，中午退房后，搭乘快艇/水上飞机返回马累。在马累市区观光，参观当地市场和清真寺。晚上搭乘航班返回上海。' },
+				{ day: '第六天：抵达上海', content: '上午抵达上海浦东国际机场，结束浪漫的马尔代夫之旅，返回温暖的家。' }
+			]
+		},
+		{
+			id: 3,
+			title: '海南双飞5日游',
+			city: '三亚',
+			cityOther: '海南',
+			price: 2580,
+			originalPrice: 3580,
+			satisfaction: 88,
+			type: '国内短线',
+			departure: '杭州',
+			destination: '海南三亚',
+			days: '5天4晚',
+			transport: '南方航空，直飞三亚',
+			keywords: ['三亚', '海南', '海岛', '度假', '热带'],
+			img: 'img/tour3.jpg',
+			desc: '热带风情，三亚度假，蜈支洲岛潜水，亚龙湾沙滩，尽享阳光',
+			features: '热带风情，三亚度假，蜈支洲岛潜水，亚龙湾沙滩，尽享阳光。海南三亚是中国最热门的海岛度假胜地，四季如春，阳光沙滩椰林，是您放松身心的绝佳选择。',
+			itinerary: [
+				{ day: '第一天：杭州 → 三亚', content: '杭州萧山机场集合，搭乘航班飞往美丽的三亚凤凰国际机场。抵达后专车接机，送往酒店休息。晚上可自由漫步三亚湾，感受椰梦长廊的浪漫夜景。' },
+				{ day: '第二天：蜈支洲岛一日游', content: '早餐后，前往【蜈支洲岛】，这是三亚最美的海岛，被誉为"中国的马尔代夫"。岛上可参加潜水、摩托艇、香蕉船等水上活动。午餐享用岛上海鲜餐。下午返回酒店休息。' },
+				{ day: '第三天：南山文化旅游区 + 天涯海角', content: '早餐后，前往【南山文化旅游区】，参观高达108米的南海观音圣像。随后前往【天涯海角】，这里是三亚的标志性景点，感受"天涯海角永相随"的浪漫情怀。' },
+				{ day: '第四天：亚龙湾 + 热带天堂森林公园', content: '早餐后，前往【亚龙湾沙滩】，这里被誉为"天下第一湾"，沙滩细腻洁白，海水清澈湛蓝。随后前往【热带天堂森林公园】，这是电影《非诚勿扰2》的取景地，可参观鸟巢度假村。' },
+				{ day: '第五天：三亚 → 杭州', content: '上午自由活动，可前往三亚市区购买特产或再次前往海边。中午退房后，专车送往三亚凤凰国际机场，搭乘航班返回杭州，结束愉快的海南之旅。' }
+			]
+		},
+		{
+			id: 4,
+			title: '日本东京8日游',
+			city: '东京',
+			cityOther: '大阪',
+			price: 7580,
+			originalPrice: 9980,
+			satisfaction: 92,
+			type: '出境短线',
+			departure: '上海',
+			destination: '日本东京、大阪',
+			days: '8天7晚',
+			transport: '全日空航空，直飞东京',
+			keywords: ['东京', '大阪', '日本', '富士山', '樱花'],
+			img: 'img/tour4.jpg',
+			desc: '东京大阪双城记，富士山、温泉、和服体验，深度探索日本文化',
+			features: '东京大阪双城记，富士山、温泉、和服体验，深度探索日本文化。日本是一个充满魅力的国度，既有现代化的大都市，又有传统的文化古迹。本次行程带您游览东京、大阪、京都、富士山等地，全方位感受日本的魅力。',
+			itinerary: [
+				{ day: '第一天：上海 → 东京', content: '上海浦东国际机场集合，搭乘全日空航空飞往东京成田国际机场。抵达后专车接机，送往酒店休息。晚上可自由前往附近超市或便利店感受日本日常生活。' },
+				{ day: '第二天：东京市区观光', content: '早餐后，前往【浅草寺】，这是东京最古老的寺庙，可体验穿和服拍照。随后前往【秋叶原】，这里是动漫和电子产品的天堂。下午前往【银座】，感受东京的繁华。晚上可前往【东京塔】或【晴空塔】欣赏夜景。' },
+				{ day: '第三天：富士山一日游', content: '早餐后，乘车前往富士山地区。首先抵达【富士山五合目】，近距离欣赏富士山美景。随后前往【忍野八海】，这是富士山融化的雪水形成的八个泉水池，被誉为"日本的九寨沟"。下午前往【河口湖】，欣赏富士山倒影。' },
+				{ day: '第四天：箱根温泉之旅', content: '早餐后，前往【箱根】，这是日本著名的温泉之乡。参观【大涌谷】，这是火山活动的遗迹，可品尝黑鸡蛋。随后入住温泉酒店，享受正宗的日式温泉和怀石料理。' },
+				{ day: '第五天：箱根 → 京都', content: '早餐后，继续享受温泉时光。随后乘车前往【京都】，这是日本传统文化的中心。抵达后参观【金阁寺】，金碧辉煌的建筑倒映在镜湖池中。随后前往【岚山】，欣赏竹林小径和渡月桥。' },
+				{ day: '第六天：京都深度游', content: '早餐后，参观【伏见稻荷大社】，这里有成千上万座红色鸟居，是京都最具代表性的景点之一。随后前往【清水寺】，这是世界文化遗产，可俯瞰京都市容。下午可前往【祇园】，有机会偶遇艺伎。' },
+				{ day: '第七天：京都 → 大阪', content: '早餐后，乘车前往【大阪】。参观【大阪城公园】，这里有宏伟的大阪城天守阁。随后前往【道顿堀】，这是大阪最热闹的美食街，可品尝章鱼小丸子、大阪烧等特色美食。晚上前往【心斋桥】购物。' },
+				{ day: '第八天：大阪 → 上海', content: '上午自由活动，可继续购物或前往【美国村】感受年轻人的文化。中午退房后，专车送往大阪关西国际机场，搭乘航班返回上海，结束愉快的日本之旅。' }
+			]
+		},
+		{
+			id: 5,
+			title: '法瑞意德12日游',
+			city: '巴黎',
+			cityOther: '瑞士、意大利、德国',
+			price: 12864,
+			originalPrice: 16800,
+			satisfaction: 89,
+			type: '出境长线',
+			departure: '上海',
+			destination: '法国、瑞士、意大利、德国',
+			days: '12天10晚',
+			transport: '汉莎航空，法兰克福转机',
+			keywords: ['巴黎', '法国', '瑞士', '意大利', '德国', '欧洲'],
+			img: 'img/tour5.jpg',
+			desc: '欧洲四国深度游，巴黎铁塔、瑞士雪山、意大利水城、德国城堡',
+			features: '欧洲四国深度游，巴黎铁塔、瑞士雪山、意大利水城、德国城堡。这是一次经典的欧洲之旅，带您领略法国的浪漫、瑞士的自然风光、意大利的艺术、德国的古堡风情。',
+			itinerary: [
+				{ day: '第一天：上海 → 法兰克福 → 巴黎', content: '上海浦东国际机场集合，搭乘汉莎航空飞往法兰克福，转机前往巴黎。抵达后专车接机，送往酒店休息。' },
+				{ day: '第二天：巴黎市区观光', content: '早餐后，参观【埃菲尔铁塔】（二层），俯瞰巴黎全景。随后前往【卢浮宫】，欣赏蒙娜丽莎、胜利女神、维纳斯等镇馆三宝。下午前往【香榭丽舍大街】和【凯旋门】。晚上可乘船游览塞纳河，欣赏巴黎夜景。' },
+				{ day: '第三天：巴黎 → 凡尔赛 → 第戎', content: '早餐后，前往【凡尔赛宫】，这是法国国王的行宫，金碧辉煌，奢华无比。随后乘车前往法国东部城市第戎，抵达后入住酒店休息。' },
+				{ day: '第四天：第戎 → 因特拉肯', content: '早餐后，乘车前往瑞士的【因特拉肯】，这是通往少女峰的门户小镇。抵达后可自由活动，在何维克街购物或远眺少女峰。晚上入住因特拉肯附近酒店。' },
+				{ day: '第五天：少女峰一日游', content: '早餐后，搭乘齿轮火车前往【少女峰】，这是欧洲最高的火车站，可欣赏壮丽的雪山风光。在山顶参观冰宫、观景台。下午返回因特拉肯。' },
+				{ day: '第六天：因特拉肯 → 琉森 → 米兰', content: '早餐后，前往瑞士著名旅游城市【琉森】，参观【卡贝尔桥】和【狮子纪念碑】。随后乘车前往意大利米兰，抵达后入住酒店休息。' },
+				{ day: '第七天：米兰 → 威尼斯', content: '早餐后，参观米兰【多姆大教堂】，这是世界第二大教堂。随后乘车前往【威尼斯】，抵达后乘船前往主岛，入住酒店。' },
+				{ day: '第八天：威尼斯一日游', content: '早餐后，参观【圣马可广场】和【圣马可大教堂】。乘坐【贡多拉】游览威尼斯水道，感受水城的独特魅力。下午前往【玻璃工厂】，参观传统玻璃制作工艺。' },
+				{ day: '第九天：威尼斯 → 佛罗伦萨 → 罗马', content: '早餐后，乘车前往【佛罗伦萨】，这是文艺复兴的发源地。参观【圣母百花大教堂】和【老桥】。随后继续乘车前往罗马，抵达后入住酒店。' },
+				{ day: '第十天：罗马一日游', content: '早餐后，参观【斗兽场】，这是古罗马帝国的标志性建筑。随后前往【梵蒂冈】，参观【圣彼得大教堂】和【西斯廷教堂】。下午前往【许愿池】和【西班牙广场】。' },
+				{ day: '第十一天：罗马 → 慕尼黑 → 上海', content: '上午自由活动，可继续购物或参观罗马其他景点。中午退房后，专车送往罗马国际机场，搭乘航班经慕尼黑转机返回上海。' },
+				{ day: '第十二天：抵达上海', content: '上午抵达上海浦东国际机场，结束精彩的欧洲四国之旅，返回温暖的家。' }
+			]
+		},
+		{
+			id: 6,
+			title: '巴厘岛6日半自助游',
+			city: '巴厘岛',
+			price: 5680,
+			originalPrice: 7880,
+			satisfaction: 91,
+			type: '出境短线',
+			departure: '上海',
+			destination: '印度尼西亚巴厘岛',
+			days: '6天4晚',
+			transport: '东方航空，直飞巴厘岛',
+			keywords: ['巴厘岛', '印尼', '海岛', '度假', '蓝梦岛'],
+			img: 'img/tour6.jpg',
+			desc: '蓝梦出海，独栋别墅，悦榕庄下午茶，纯玩无购物，度假首选',
+			features: '蓝梦出海，独栋别墅，悦榕庄下午茶，纯玩无购物，度假首选。巴厘岛是印度尼西亚最著名的旅游胜地，以其独特的文化、美丽的海滩、壮观的火山而闻名。本次行程带您体验真正的巴厘岛度假风情。',
+			itinerary: [
+				{ day: '第一天：上海 → 巴厘岛', content: '上海浦东国际机场集合，搭乘东方航空飞往巴厘岛登巴萨国际机场。抵达后专车接机，送往独栋泳池别墅酒店。晚上可在酒店泳池放松或前往附近海滩欣赏日落。' },
+				{ day: '第二天：蓝梦岛一日游', content: '早餐后，搭乘快艇前往【蓝梦岛】，这是巴厘岛附近最美的离岛。抵达后参加【浮潜】，观赏多彩的珊瑚和热带鱼。随后前往【恶魔的眼泪】，这是蓝梦岛最著名的景点，欣赏壮观的海浪。午餐享用岛上BBQ海鲜餐。下午返回巴厘岛主岛。' },
+				{ day: '第三天：乌布文化之旅', content: '早餐后，前往【乌布】，这是巴厘岛的文化艺术中心。参观【圣猴森林公园】，与可爱的猴子互动。随后前往【乌布皇宫】，了解巴厘岛传统建筑。下午可在【乌布市场】购买特色手工艺品。傍晚体验【SPA水疗】，放松身心。' },
+				{ day: '第四天：自由活动', content: '全天自由活动，享受您的度假时光。您可以：1) 享受别墅泳池；2) 前往【金巴兰海滩】欣赏日落海鲜餐；3) 参加【漂流】活动；4) 或只是在酒店悠闲地看书发呆。' },
+				{ day: '第五天：自由活动 → 库塔', content: '上午继续自由活动。中午退房后，前往【库塔】地区。这里是巴厘岛最热闹的地方，有大型购物中心和冲浪海滩。晚上可在库塔海滩欣赏日落，随后前往机场。' },
+				{ day: '第六天：巴厘岛 → 上海', content: '凌晨搭乘航班返回上海，上午抵达上海浦东国际机场，结束愉快的巴厘岛度假之旅，返回温暖的家。' }
+			]
+		},
+		{
+			id: 7,
+			title: '塞舌尔迪拜9日游',
+			city: '迪拜',
+			cityOther: '塞舌尔',
+			price: 15880,
+			originalPrice: 19880,
+			satisfaction: 94,
+			type: '出境长线',
+			departure: '上海',
+			destination: '塞舌尔、迪拜',
+			days: '9天7晚',
+			transport: '阿联酋航空，迪拜转机',
+			keywords: ['迪拜', '塞舌尔', '阿联酋', '奢华', '海岛'],
+			img: 'img/tour7.jpg',
+			desc: '一游两国，4晚塞舌尔海岛，2晚迪拜奢华，香港EK往返',
+			features: '一游两国，4晚塞舌尔海岛，2晚迪拜奢华，阿联酋航空往返。塞舌尔被誉为"印度洋上的明珠"，是威廉王子和凯特王妃的蜜月胜地。迪拜则以奢华和现代建筑闻名。本次行程让您一次体验两种不同的奢华风情。',
+			itinerary: [
+				{ day: '第一天：上海 → 迪拜 → 塞舌尔', content: '上海浦东国际机场集合，搭乘阿联酋航空飞往迪拜，转机前往塞舌尔马埃岛。夜宿飞机上，期待精彩之旅。' },
+				{ day: '第二天：抵达塞舌尔', content: '上午抵达塞舌尔马埃岛国际机场。办理入境手续后，专车接机，送往海滩度假村。下午自由活动，可在酒店沙滩或泳池放松，开始您的海岛度假时光。' },
+				{ day: '第三天：普拉兰岛一日游', content: '早餐后，搭乘高速双体船前往【普拉兰岛】。参观【五月谷】，这里是世界自然遗产，生长着珍稀的海椰子树。随后前往【拉齐奥海滩】，这是世界上最美的海滩之一，白沙滩和绿松石般的海水。下午返回马埃岛。' },
+				{ day: '第四天：自由活动', content: '全天自由活动。您可以：1) 参加【跳岛浮潜】；2) 享受【SPA水疗】；3) 参加【海钓】活动；4) 或只是在酒店享受悠闲时光。' },
+				{ day: '第五天：自由活动', content: '全天自由活动。建议前往【维多利亚】市区观光，参观塞舌尔国家植物园、市场等。或继续享受海岛度假时光。' },
+				{ day: '第六天：塞舌尔 → 迪拜', content: '上午继续享受度假村设施。中午退房后，专车送往塞舌尔国际机场，搭乘航班飞往迪拜。抵达后专车接机，送往迪拜奢华酒店入住。晚上可前往【迪拜喷泉】欣赏音乐喷泉表演。' },
+				{ day: '第七天：迪拜市区观光', content: '早餐后，参观【迪拜博物馆】，了解迪拜的历史。随后前往【朱美拉棕榈岛】，外观【亚特兰蒂斯酒店】。下午前往【迪拜购物中心】，这里是世界最大的购物中心之一，可自由购物。' },
+				{ day: '第八天：迪拜沙漠冲沙 → 上海', content: '早餐后，前往【阿布扎比】，参观【谢赫扎耶德清真寺】，这是世界上最奢华的清真寺之一。随后参加【沙漠冲沙】活动，体验阿拉伯沙漠风情，享用沙漠烧烤晚餐。晚上专车送往迪拜国际机场，搭乘航班返回上海。' },
+				{ day: '第九天：抵达上海', content: '上午抵达上海浦东国际机场，结束奢华的塞舌尔迪拜之旅，返回温暖的家。' }
+			]
+		},
+		{
+			id: 8,
+			title: '土耳其9日游',
+			city: '伊斯坦布尔',
+			cityOther: '卡帕多奇亚',
+			price: 7999,
+			originalPrice: 9999,
+			satisfaction: 93,
+			type: '出境长线',
+			departure: '上海',
+			destination: '土耳其',
+			days: '9天7晚',
+			transport: '土耳其航空，直飞伊斯坦布尔',
+			keywords: ['土耳其', '伊斯坦布尔', '热气球', '棉花堡', '浪漫'],
+			img: 'img/tour8.jpg',
+			desc: '花样姐姐同款行程，热气球、棉花堡、蓝色清真寺，浪漫土耳其',
+			features: '花样姐姐同款行程，热气球、棉花堡、蓝色清真寺，浪漫土耳其。土耳其是一个横跨欧亚大陆的国家，有着悠久的历史和丰富的文化遗产。从伊斯坦布尔的蓝色清真寺到卡帕多奇亚的热气球，从以弗所的古希腊遗迹到棉花堡的温泉，土耳其之旅定会让您难忘。',
+			itinerary: [
+				{ day: '第一天：上海 → 伊斯坦布尔', content: '上海浦东国际机场集合，搭乘土耳其航空飞往伊斯坦布尔。抵达后专车接机，送往酒店休息。晚上可自由前往附近餐厅品尝土耳其烤肉。' },
+				{ day: '第二天：伊斯坦布尔市区观光', content: '早餐后，参观【蓝色清真寺】，这是伊斯坦布尔最具代表性的清真寺，内部装饰着两万多块蓝色瓷砖。随后前往【圣索菲亚大教堂】，这是拜占庭建筑的杰作。下午前往【托普卡帕宫】，这是奥斯曼帝国的皇宫。晚上乘船游览【博斯普鲁斯海峡】，欣赏欧亚两岸风光。' },
+				{ day: '第三天：伊斯坦布尔 → 卡帕多奇亚', content: '早餐后，搭乘内陆航班飞往卡帕多奇亚。抵达后专车接机，参观【鸽子谷】和【乌奇萨城堡】。随后前往【格雷梅露天博物馆】，这里是世界自然和文化双遗产，拥有独特的岩石地貌和古老的岩窟教堂。' },
+				{ day: '第四天：卡帕多奇亚热气球体验', content: '清晨（如天气条件允许）参加【热气球】活动，在数百米高空欣赏卡帕多奇亚独特的月球地貌。这是土耳其最浪漫的体验之一。下午继续游览卡帕多奇亚，参观【地下城】和【精灵烟囱】。' },
+				{ day: '第五天：卡帕多奇亚 → 孔亚 → 棉花堡', content: '早餐后，乘车前往【孔亚】，这是土耳其的宗教文化中心，参观【梅夫拉纳博物馆】。随后继续乘车前往【棉花堡】，抵达后入住温泉酒店，晚上可享受温泉。' },
+				{ day: '第六天：棉花堡 → 以弗所 → 库萨达斯', content: '早餐后，参观【棉花堡】，这是由碳酸钙沉积形成的白色梯田，被誉为"世界第八大奇迹"。您可以赤脚在温泉中漫步。随后前往【以弗所】，这是古罗马时期最大的城市之一，保存完好的遗迹令人震撼。晚上入住库萨达斯海边酒店。' },
+				{ day: '第七天：库萨达斯 → 伊兹密尔 → 伊斯坦布尔', content: '早餐后，自由享受海边时光。随后乘车前往伊兹密尔，搭乘内陆航班返回伊斯坦布尔。抵达后专车接机，送往酒店休息。' },
+				{ day: '第八天：伊斯坦布尔自由活动', content: '全天自由活动。您可以：1) 前往【大巴扎】购物，这里是世界上最大的室内市场；2) 前往【独立大街】感受现代伊斯坦布尔；3) 或继续游览昨天未及的景点。' },
+				{ day: '第九天：伊斯坦布尔 → 上海', content: '上午自由活动，可继续购物或购买特产。中午退房后，专车送往伊斯坦布尔国际机场，搭乘航班返回上海，结束浪漫的土耳其之旅。' }
+			]
+		},
+		{
+			id: 9,
+			title: '日本大阪6日游',
+			city: '大阪',
+			cityOther: '京都、箱根',
+			price: 6580,
+			originalPrice: 8580,
+			satisfaction: 87,
+			type: '出境短线',
+			departure: '上海',
+			destination: '日本大阪、京都、箱根',
+			days: '6天5晚',
+			transport: '全日空航空，直飞大阪',
+			keywords: ['大阪', '京都', '箱根', '日本', '温泉'],
+			img: 'img/tour9.jpg',
+			desc: '大阪京都箱根双飞，不走回头路，境外无自费，超值之旅',
+			features: '大阪京都箱根双飞，不走回头路，境外无自费，超值之旅。本次行程带您游览日本关西地区的精华：大阪的美食与购物、京都的传统文化、箱根的温泉与富士山。一次行程，多种体验。',
+			itinerary: [
+				{ day: '第一天：上海 → 大阪', content: '上海浦东国际机场集合，搭乘全日空航空飞往大阪关西国际机场。抵达后专车接机，送往酒店休息。晚上可自由前往【道顿堀】，感受大阪的热闹气氛。' },
+				{ day: '第二天：大阪市区观光', content: '早餐后，参观【大阪城公园】，这是大阪的标志性景点，可登上天守阁了解大阪历史。随后前往【心斋桥】和【道顿堀】，这里是大阪最繁华的商业区，可自由购物和品尝美食。下午前往【美国村】，感受年轻人的潮流文化。' },
+				{ day: '第三天：大阪 → 京都', content: '早餐后，乘车前往【京都】，这是日本传统文化的中心。参观【金阁寺】，金碧辉煌的建筑倒映在镜湖池中。随后前往【岚山】，欣赏竹林小径和渡月桥。下午参观【伏见稻荷大社】，这里有成千上万座红色鸟居。' },
+				{ day: '第四天：京都 → 箱根', content: '早餐后，继续京都深度游。参观【清水寺】，这是世界文化遗产，可俯瞰京都市容。随后前往【祇园】，有机会偶遇艺伎。中午乘车前往【箱根】，这是日本著名的温泉之乡。抵达后入住温泉酒店，享受正宗的日式温泉和怀石料理。' },
+				{ day: '第五天：箱根一日游', content: '早餐后，继续享受温泉时光。随后参观【大涌谷】，这是火山活动的遗迹，可品尝黑鸡蛋。乘坐【箱根空中缆车】和【海盗船】游览芦之湖，天气好时可远眺富士山。下午继续享受温泉。' },
+				{ day: '第六天：箱根 → 东京 → 上海', content: '早餐后，乘车前往东京。可选择前往【秋叶原】或【银座】自由购物。中午退房后，专车送往东京成田国际机场，搭乘航班返回上海，结束愉快的日本之旅。' }
+			]
+		}
+	];
+
+	function getUrlParameter(name) {
+		const urlParams = new URLSearchParams(window.location.search);
+		return urlParams.get(name);
+	}
+
+	function loadTourDetail() {
+		const tourId = getUrlParameter('id') || 1;
+		const tour = tourData.find(t => t.id === parseInt(tourId));
+		
+		if (!tour) {
+			alert('未找到该旅游项目');
+			return;
+		}
+
+		document.getElementById('tour-title').textContent = tour.title;
+		document.getElementById('tour-price').textContent = tour.price.toLocaleString();
+		document.getElementById('tour-original-price').textContent = '¥' + tour.originalPrice.toLocaleString();
+		document.getElementById('tour-discount').textContent = Math.round((tour.price / tour.originalPrice) * 10) / 10 + '折';
+		document.getElementById('tour-departure').textContent = tour.departure;
+		document.getElementById('tour-destination').textContent = tour.destination;
+		document.getElementById('tour-days').textContent = tour.days;
+		document.getElementById('tour-satisfaction').textContent = tour.satisfaction + '%';
+		document.getElementById('tour-transport').textContent = tour.transport;
+		document.getElementById('tour-type').textContent = tour.type;
+		document.getElementById('tour-features').textContent = tour.features;
+
+		const images = document.querySelectorAll('.tour-images img');
+		images[0].src = tour.img;
+		images[0].alt = tour.title;
+		images[1].src = `img/tour${(parseInt(tourId) % 9) + 1}.jpg`;
+		images[2].src = `img/tour${((parseInt(tourId) + 1) % 9) + 1}.jpg`;
+
+		const itineraryContainer = document.querySelector('.tour-itinerary');
+		itineraryContainer.innerHTML = tour.itinerary.map(item => `
+			<div class="day">
+				<h4>${item.day}</h4>
+				<p>${item.content}</p>
+			</div>
+		`).join('');
+	}
+
+	document.addEventListener('DOMContentLoaded', loadTourDetail);
+
+	const hotFigures = document.querySelectorAll('.hot sidebox .figure figure');
+	hotFigures.forEach(figure => {
+		figure.addEventListener('click', function() {
+			const tourId = this.getAttribute('data-tour-id');
+			if (tourId) {
+				window.location.href = 'tour-detail.html?id=' + tourId;
+			}
+		});
+	});
+	</script>
 </body>
 </html>
