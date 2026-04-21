@@ -477,7 +477,8 @@ function displayResults(results, query) {
 		
 		document.querySelectorAll('.result-item').forEach(item => {
 			item.addEventListener('click', () => {
-				window.location.href = 'tour-detail.html';
+				const tourId = item.getAttribute('data-id');
+				window.location.href = 'tour-detail.html?id=' + tourId;
 			});
 		});
 	}

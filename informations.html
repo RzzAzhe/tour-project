@@ -72,7 +72,7 @@
           </ol>
           <div class="buy">
           <div class="price">￥<strong>2864</strong> <s>¥3980</s></div>
-          <div class="reserve"><a href="tour-detail.html">立即抢购</a></div>
+          <div class="reserve"><a href="tour-detail.html?id=1">立即抢购</a></div>
           </div>
           <div class="type">国内长线</div>
           <div class="disc"><span>4.7折</span></div>
@@ -93,7 +93,7 @@
             <div class="buy">
                 <div class="price">¥<strong>8039</strong>  <s>¥9980</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=2">立即抢购</a>
                 </div>
             </div>
             <div class="type">出境长线</div>
@@ -118,7 +118,7 @@
             <div class="buy">
                 <div class="price">¥<strong>2709</strong>  <s>¥3280</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=3">立即抢购</a>
                 </div>
             </div>
             <div class="type">自助旅游</div>
@@ -143,7 +143,7 @@
             <div class="buy">
                 <div class="price">¥<strong>9499</strong>  <s>¥9999</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=4">立即抢购</a>
                 </div>
             </div>
             <div class="type">自助旅游</div>
@@ -168,7 +168,7 @@
             <div class="buy">
                 <div class="price">¥<strong>9199</strong>  <s>¥9999</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=5">立即抢购</a>
                 </div>
             </div>
             <div class="type">国内短线</div>
@@ -193,7 +193,7 @@
             <div class="buy">
                 <div class="price">¥<strong>6488</strong>  <s>¥8460</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=6">立即抢购</a>
                 </div>
             </div>
             <div class="type">国内短线</div>
@@ -218,7 +218,7 @@
             <div class="buy">
                 <div class="price">¥<strong>9669</strong>  <s>¥9999</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=7">立即抢购</a>
                 </div>
             </div>
             <div class="type">游轮观光</div>
@@ -243,7 +243,7 @@
             <div class="buy">
                 <div class="price">¥<strong>9999</strong>  <s>¥9999</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=8">立即抢购</a>
                 </div>
             </div>
             <div class="type">出境长线</div>
@@ -268,7 +268,7 @@
             <div class="buy">
                 <div class="price">¥<strong>5284</strong>  <s>¥8437</s>
                 </div>
-                <div class="reserve"><a href="tour-detail.html">立即抢购</a>
+                <div class="reserve"><a href="tour-detail.html?id=9">立即抢购</a>
                 </div>
             </div>
             <div class="type">国内短线</div>
@@ -282,7 +282,7 @@
 <div class="more">加载更多...</div>
 </article>
 <aside class="sidebar">
-    <div class="recommend sidebox">
+    <div class="recommend sidebox scroll-animate">
     <h3>景点推荐</h3>
     <div class="tag">
     <ul>
@@ -310,7 +310,7 @@
 	</ul>
 </div>
     </div>
-    <div class="hot sidebox">
+    <div class="hot sidebox scroll-animate">
     <h3>热门旅游</h3>
     <div class="figure">
     <figure>
@@ -330,7 +330,7 @@
     <figcaption>富山大阪东京8日游</figcaption>
     </div>
     </div>
-    <div class="treasure sidebox">
+    <div class="treasure sidebox scroll-animate">
     <h3>旅游百宝箱</h3>
     <div class="box">
     <a href="" class="trea1">天气预报</a>
@@ -379,5 +379,28 @@
 	</div>
 	<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
 	</footer>
+<script>
+function initScrollAnimation() {
+    const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-animate-left, .scroll-animate-right, .scroll-animate-scale, .scroll-animate-fade');
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px 0px -50px 0px',
+        threshold: 0.1
+    };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate-in');
+            } else {
+                entry.target.classList.remove('animate-in');
+            }
+        });
+    }, observerOptions);
+    animatedElements.forEach(el => {
+        observer.observe(el);
+    });
+}
+document.addEventListener('DOMContentLoaded', initScrollAnimation);
+</script>
 </body>
 </html>

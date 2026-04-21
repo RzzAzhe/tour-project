@@ -241,7 +241,7 @@
 </div>
 </article>
 <aside class="sidebar">
-    <div class="recommend sidebox">
+    <div class="recommend sidebox scroll-animate">
     <h3>景点推荐</h3>
     <div class="tag">
     <ul>
@@ -269,7 +269,7 @@
 	</ul>
 </div>
     </div>
-    <div class="hot sidebox">
+    <div class="hot sidebox scroll-animate">
     <h3>热门旅游</h3>
     <div class="figure">
     <figure>
@@ -289,7 +289,7 @@
     <figcaption>富山大阪东京8日游</figcaption>
     </div>
     </div>
-    <div class="treasure sidebox">
+    <div class="treasure sidebox scroll-animate">
     <h3>旅游百宝箱</h3>
     <div class="box">
     <a href="" class="trea1">天气预报</a>
@@ -339,5 +339,28 @@
 	</div>
 	<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
 	</footer>
+<script>
+function initScrollAnimation() {
+    const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-animate-left, .scroll-animate-right, .scroll-animate-scale, .scroll-animate-fade');
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px 0px -50px 0px',
+        threshold: 0.1
+    };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate-in');
+            } else {
+                entry.target.classList.remove('animate-in');
+            }
+        });
+    }, observerOptions);
+    animatedElements.forEach(el => {
+        observer.observe(el);
+    });
+}
+document.addEventListener('DOMContentLoaded', initScrollAnimation);
+</script>
 </body>
 </html>
