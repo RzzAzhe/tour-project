@@ -97,7 +97,7 @@
     </div>
     <div class="tour-grid">
     <figure class="card scroll-animate animate-delay-100">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=1">
         <div class="img-container">
         <img src="img/tour1.jpg" alt="">
         <div class="hover-overlay">
@@ -116,7 +116,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-200">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=2">
         <div class="img-container">
         <img src="img/tour2.jpg" alt="">
         <div class="hover-overlay">
@@ -135,7 +135,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-300">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=3">
         <div class="img-container">
         <img src="img/tour3.jpg" alt="">
         <div class="hover-overlay">
@@ -154,7 +154,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-400">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=4">
         <div class="img-container">
         <img src="img/tour4.jpg" alt="">
         <div class="hover-overlay">
@@ -173,7 +173,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-500">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=5">
         <div class="img-container">
         <img src="img/tour5.jpg" alt="">
         <div class="hover-overlay">
@@ -192,7 +192,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-600">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=6">
         <div class="img-container">
         <img src="img/tour6.jpg" alt="">
         <div class="hover-overlay">
@@ -211,7 +211,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-100">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=7">
         <div class="img-container">
         <img src="img/tour7.jpg" alt="">
         <div class="hover-overlay">
@@ -230,7 +230,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-200">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=8">
         <div class="img-container">
         <img src="img/tour8.jpg" alt="">
         <div class="hover-overlay">
@@ -249,7 +249,7 @@
     </a>
     </figure>
     <figure class="card scroll-animate animate-delay-300">
-    <a href="tour-detail.html">
+    <a href="tour-detail.html?id=9">
         <div class="img-container">
         <img src="img/tour9.jpg" alt="">
         <div class="hover-overlay">
@@ -545,6 +545,8 @@ function initScrollAnimation() {
 		entries.forEach(entry => {
 			if (entry.isIntersecting) {
 				entry.target.classList.add('animate-in');
+			} else {
+				entry.target.classList.remove('animate-in');
 			}
 		});
 	}, observerOptions);
