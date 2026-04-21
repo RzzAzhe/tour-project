@@ -7,23 +7,23 @@
 	<link rel="stylesheet" href="css/basic.css">
 	<style>
 	.tour-detail {
-		width: 900px;
-		margin: 0 auto;
-		color: #666;
+		width: 100%;
+		color: var(--text-secondary);
 	}
 	.tour-detail h2 {
-		font-size: 32px;
-		font-weight: normal;
-		color: #333;
-		border-bottom: 1px dashed #ccc;
+		font-size: 28px;
+		font-weight: 700;
+		color: var(--text-primary);
+		border-bottom: 2px solid var(--border-color);
 		padding: 0 0 15px 0;
-		margin-bottom: 20px;
+		margin-bottom: 24px;
 	}
 	.tour-info {
-		background: #fafafa;
-		padding: 20px;
-		margin-bottom: 20px;
-		border-radius: 5px;
+		background: var(--bg-primary);
+		padding: 24px;
+		margin-bottom: 24px;
+		border-radius: var(--radius-lg);
+		box-shadow: var(--shadow-sm);
 	}
 	.tour-info .price-info {
 		text-align: center;
@@ -31,22 +31,23 @@
 	}
 	.tour-info .price-info .current-price {
 		font-size: 36px;
-		color: #f60;
-		font-weight: bold;
+		color: var(--danger-color);
+		font-weight: 700;
 	}
 	.tour-info .price-info .original-price {
 		font-size: 20px;
-		color: #999;
+		color: var(--text-light);
 		text-decoration: line-through;
 		margin-left: 15px;
 	}
 	.tour-info .price-info .discount {
-		background: #f60;
+		background: var(--accent-color);
 		color: #fff;
-		padding: 3px 8px;
-		border-radius: 3px;
+		padding: 4px 10px;
+		border-radius: var(--radius-sm);
 		font-size: 14px;
 		margin-left: 10px;
+		font-weight: 600;
 	}
 	.tour-info .details {
 		display: flex;
@@ -55,69 +56,75 @@
 	.tour-info .details .detail-item {
 		width: 50%;
 		padding: 10px 0;
-		font-size: 16px;
+		font-size: 15px;
 	}
 	.tour-info .details .detail-item strong {
-		color: #333;
+		color: var(--text-primary);
 		margin-right: 10px;
+		font-weight: 500;
 	}
 	.tour-booking {
-		background: #fafafa;
-		padding: 20px;
-		margin-bottom: 20px;
-		border-radius: 5px;
+		background: var(--bg-primary);
+		padding: 24px;
+		margin-bottom: 24px;
+		border-radius: var(--radius-lg);
 		text-align: center;
+		box-shadow: var(--shadow-sm);
 	}
 	.tour-booking .book-button {
 		display: inline-block;
 		width: 200px;
 		height: 50px;
 		line-height: 50px;
-		background: #f80;
+		background: linear-gradient(135deg, var(--accent-color) 0%, #ea7c00 100%);
 		color: #fff;
-		font-size: 20px;
-		border-radius: 5px;
+		font-size: 18px;
+		border-radius: var(--radius-md);
 		text-decoration: none;
-		transition: all 0.3s ease;
+		transition: all var(--transition-normal);
+		font-weight: 600;
+		box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4);
 	}
 	.tour-booking .book-button:hover {
-		background: #f90;
-		transform: scale(1.02);
+		transform: translateY(-2px);
+		box-shadow: 0 8px 25px rgba(245, 158, 11, 0.5);
 	}
 	.tour-section {
 		margin-bottom: 30px;
 	}
 	.tour-section h3 {
-		font-size: 24px;
-		font-weight: normal;
-		color: #333;
-		margin-bottom: 15px;
-		padding-left: 10px;
-		border-left: 3px solid #458b00;
+		font-size: 22px;
+		font-weight: 600;
+		color: var(--text-primary);
+		margin-bottom: 16px;
+		padding-left: 12px;
+		border-left: 3px solid var(--primary-color);
 	}
 	.tour-section p {
-		line-height: 2;
+		line-height: 1.8;
 		text-indent: 2em;
 		margin-bottom: 15px;
+		color: var(--text-secondary);
 	}
 	.tour-section ul {
 		margin-left: 2em;
 		margin-bottom: 15px;
 	}
 	.tour-section ul li {
-		line-height: 2;
+		line-height: 1.8;
 		list-style-type: disc;
+		color: var(--text-secondary);
 	}
 	.tour-itinerary {
-		background: #fafafa;
-		padding: 20px;
-		margin-bottom: 20px;
-		border-radius: 5px;
+		background: var(--bg-secondary);
+		padding: 24px;
+		margin-bottom: 24px;
+		border-radius: var(--radius-md);
 	}
 	.tour-itinerary .day {
 		margin-bottom: 20px;
 		padding-bottom: 20px;
-		border-bottom: 1px dashed #ccc;
+		border-bottom: 1px dashed var(--border-color);
 	}
 	.tour-itinerary .day:last-child {
 		margin-bottom: 0;
@@ -125,9 +132,10 @@
 		border-bottom: none;
 	}
 	.tour-itinerary .day h4 {
-		font-size: 18px;
-		color: #458b00;
+		font-size: 16px;
+		color: var(--primary-color);
 		margin-bottom: 10px;
+		font-weight: 600;
 	}
 	.tour-itinerary .day p {
 		line-height: 1.8;
@@ -139,35 +147,46 @@
 	.tour-images .image-grid {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 10px;
+		gap: 16px;
 	}
 	.tour-images .image-grid figure {
-		width: 280px;
-		border: 1px solid #ccc;
-		border-radius: 5px;
-		padding: 5px;
+		flex: 1;
+		min-width: 220px;
+		border: none;
+		border-radius: var(--radius-md);
+		padding: 0;
 		text-align: center;
+		overflow: hidden;
+		box-shadow: var(--shadow-sm);
+		transition: all var(--transition-normal);
+	}
+	.tour-images .image-grid figure:hover {
+		transform: translateY(-4px);
+		box-shadow: var(--shadow-lg);
 	}
 	.tour-images .image-grid img {
 		width: 100%;
-		height: 180px;
+		height: 160px;
 		object-fit: cover;
-		border-radius: 3px;
+		border-radius: 0;
 	}
 	.tour-images .image-grid figcaption {
-		padding: 5px 0;
+		padding: 12px;
 		font-size: 14px;
-		color: #666;
+		color: var(--text-secondary);
+		background: var(--bg-primary);
 	}
 	.tour-notes {
-		background: #fafafa;
-		padding: 20px;
-		border-radius: 5px;
+		background: var(--bg-primary);
+		padding: 24px;
+		border-radius: var(--radius-lg);
+		box-shadow: var(--shadow-sm);
 	}
 	.tour-notes h4 {
-		font-size: 18px;
-		color: #333;
-		margin-bottom: 10px;
+		font-size: 16px;
+		color: var(--text-primary);
+		margin-bottom: 12px;
+		font-weight: 600;
 	}
 	.tour-notes p {
 		line-height: 1.8;
@@ -223,10 +242,10 @@
     </div>
 </div>
 <div id="container">
-<article class="tour-detail">
-	<h2 id="tour-title">曼谷-芭提雅6日游</h2>
+<article class="list tour-detail">
+	<h2 id="tour-title" class="scroll-animate">曼谷-芭提雅6日游</h2>
 	
-	<div class="tour-images">
+	<div class="tour-images scroll-animate animate-delay-100">
 		<div class="image-grid">
 			<figure>
 				<img src="img/tour1.jpg" alt="曼谷-芭提雅6日游">
@@ -243,7 +262,7 @@
 		</div>
 	</div>
 	
-	<div class="tour-info">
+	<div class="tour-info scroll-animate animate-delay-200">
 		<div class="price-info">
 			<span class="current-price">¥<strong id="tour-price">2864</strong>起</span>
 			<span class="original-price" id="tour-original-price">¥3980</span>
@@ -277,11 +296,11 @@
 		</div>
 	</div>
 	
-	<div class="tour-booking">
+	<div class="tour-booking scroll-animate animate-delay-300">
 		<a href="#" class="book-button">立即抢购</a>
 	</div>
 	
-	<div class="tour-section">
+	<div class="tour-section scroll-animate animate-delay-100">
 		<h3>线路特色</h3>
 		<p id="tour-features">包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券。全程精选优质景点，让您的泰国之旅精彩纷呈。专业导游全程陪同，为您提供最优质的服务。</p>
 	</div>
@@ -370,7 +389,7 @@
 	</div>
 </article>
 <aside class="sidebar">
-    <div class="recommend sidebox">
+    <div class="recommend sidebox scroll-animate">
     <h3>景点推荐</h3>
     <div class="tag">
     <ul>
@@ -398,7 +417,7 @@
 	</ul>
 </div>
     </div>
-    <div class="hot sidebox">
+    <div class="hot sidebox scroll-animate animate-delay-100">
     <h3>热门旅游</h3>
     <div class="figure">
     <figure data-tour-id="1">
@@ -419,7 +438,7 @@
 </figure>
     </div>
     </div>
-    <div class="treasure sidebox">
+    <div class="treasure sidebox scroll-animate animate-delay-200">
     <h3>旅游百宝箱</h3>
     <div class="box">
     <a href="https://www.weather.com.cn/" target="_blank" class="trea1">天气预报</a>
@@ -431,7 +450,7 @@
 </aside>
 </div>
 
-	<footer id="footer">
+	<footer id="footer" class="scroll-animate">
 	<div class="top">
 	<div class="block left">
 	<h3>合作伙伴</h3>
@@ -770,6 +789,36 @@
 			}
 		});
 	});
+
+	function initScrollAnimation() {
+		const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-animate-left, .scroll-animate-right, .scroll-animate-scale, .scroll-animate-fade');
+		
+		const observerOptions = {
+			root: null,
+			rootMargin: '0px 0px -50px 0px',
+			threshold: 0.1
+		};
+		
+		const observer = new IntersectionObserver((entries) => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('animate-in');
+				} else {
+					entry.target.classList.remove('animate-in');
+				}
+			});
+		}, observerOptions);
+		
+		animatedElements.forEach(el => {
+			observer.observe(el);
+		});
+	}
+
+	document.addEventListener('DOMContentLoaded', initScrollAnimation);
+
+	if (document.readyState === 'complete' || document.readyState === 'interactive') {
+		initScrollAnimation();
+	}
 	</script>
 </body>
 </html>
