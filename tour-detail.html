@@ -137,12 +137,62 @@
 		margin-bottom: 10px;
 		font-weight: 600;
 	}
-	.tour-itinerary .day p {
+	.tour-itinerary .day .day-content {
+		display: flex;
+		gap: 20px;
+		align-items: flex-start;
+	}
+	.tour-itinerary .day .day-img {
+		width: 280px;
+		height: 180px;
+		object-fit: cover;
+		border-radius: var(--radius-md);
+		flex-shrink: 0;
+		box-shadow: var(--shadow-md);
+		transition: transform var(--transition-normal);
+	}
+	.tour-itinerary .day .day-img:hover {
+		transform: scale(1.02);
+	}
+	.tour-itinerary .day .day-text {
+		flex: 1;
+	}
+	.tour-itinerary .day .day-text p {
 		line-height: 1.8;
 		text-indent: 2em;
+		margin-bottom: 16px;
+	}
+	.tour-itinerary .day .day-highlight {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+		margin-top: 10px;
+	}
+	.tour-itinerary .day .highlight-tag {
+		display: inline-block;
+		padding: 6px 14px;
+		background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+		color: #fff;
+		border-radius: 20px;
+		font-size: 13px;
+		font-weight: 500;
+		box-shadow: var(--shadow-sm);
+		transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+	}
+	.tour-itinerary .day .highlight-tag:hover {
+		transform: translateY(-2px);
+		box-shadow: var(--shadow-md);
 	}
 	.tour-images {
 		margin-bottom: 30px;
+	}
+	.tour-images h3 {
+		font-size: 22px;
+		font-weight: 600;
+		color: var(--text-primary);
+		margin-bottom: 20px;
+		padding-left: 12px;
+		border-left: 3px solid var(--primary-color);
 	}
 	.tour-images .image-grid {
 		display: flex;
@@ -151,7 +201,7 @@
 	}
 	.tour-images .image-grid figure {
 		flex: 1;
-		min-width: 220px;
+		min-width: 180px;
 		border: none;
 		border-radius: var(--radius-md);
 		padding: 0;
@@ -166,13 +216,13 @@
 	}
 	.tour-images .image-grid img {
 		width: 100%;
-		height: 160px;
+		height: 140px;
 		object-fit: cover;
 		border-radius: 0;
 	}
 	.tour-images .image-grid figcaption {
-		padding: 12px;
-		font-size: 14px;
+		padding: 10px;
+		font-size: 13px;
 		color: var(--text-secondary);
 		background: var(--bg-primary);
 	}
@@ -246,6 +296,7 @@
 	<h2 id="tour-title" class="scroll-animate">曼谷-芭提雅6日游</h2>
 	
 	<div class="tour-images scroll-animate animate-delay-100">
+		<h3>精选景点图片</h3>
 		<div class="image-grid">
 			<figure>
 				<img src="img/tour1.jpg" alt="曼谷-芭提雅6日游">
@@ -258,6 +309,18 @@
 			<figure>
 				<img src="img/tour3.jpg" alt="曼谷-芭提雅6日游">
 				<figcaption>泰国特色表演</figcaption>
+			</figure>
+			<figure>
+				<img src="img/tour4.jpg" alt="曼谷-芭提雅6日游">
+				<figcaption>格兰岛浮潜</figcaption>
+			</figure>
+			<figure>
+				<img src="img/tour5.jpg" alt="曼谷-芭提雅6日游">
+				<figcaption>东芭乐园</figcaption>
+			</figure>
+			<figure>
+				<img src="img/tour6.jpg" alt="曼谷-芭提雅6日游">
+				<figcaption>热带水果园</figcaption>
 			</figure>
 		</div>
 	</div>
@@ -305,37 +368,95 @@
 		<p id="tour-features">包团特惠，超丰富景点，升级1晚国五，无自费，更赠送600元/成人自费券。全程精选优质景点，让您的泰国之旅精彩纷呈。专业导游全程陪同，为您提供最优质的服务。</p>
 	</div>
 	
-	<div class="tour-section">
+	<div class="tour-section scroll-animate animate-delay-100">
 		<h3>行程安排</h3>
 		<div class="tour-itinerary">
 			<div class="day">
 				<h4>第一天：杭州 → 曼谷</h4>
-				<p>指定时间在杭州萧山国际机场集合，搭乘国际航班飞往泰国首都曼谷，抵达后专车接机，送往酒店休息，调整时差，准备迎接精彩的旅程。</p>
+				<div class="day-content">
+					<img src="img/tour1.jpg" alt="杭州萧山机场" class="day-img">
+					<div class="day-text">
+						<p>指定时间在杭州萧山国际机场集合，搭乘国际航班飞往泰国首都曼谷，抵达后专车接机，送往酒店休息，调整时差，准备迎接精彩的旅程。</p>
+						<div class="day-highlight">
+							<span class="highlight-tag">✈️ 国际航班</span>
+							<span class="highlight-tag">🏨 酒店入住</span>
+						</div>
+					</div>
+				</div>
 			</div>
 			<div class="day">
 				<h4>第二天：曼谷市区游览</h4>
-				<p>早餐后，前往参观泰国最具代表性的名胜古迹【大皇宫】，它是历代王宫保存最完美、规模最大、最有民族特色的王宫。随后参观【玉佛寺】，寺内供奉着泰国的国宝"玉佛"。午餐后前往【五世皇柚木行宫】，这是世界上最大的金色柚木建筑。</p>
+				<div class="day-content">
+					<img src="img/tour2.jpg" alt="曼谷大皇宫" class="day-img">
+					<div class="day-text">
+						<p>早餐后，前往参观泰国最具代表性的名胜古迹【大皇宫】，它是历代王宫保存最完美、规模最大、最有民族特色的王宫。随后参观【玉佛寺】，寺内供奉着泰国的国宝"玉佛"。午餐后前往【五世皇柚木行宫】，这是世界上最大的金色柚木建筑。</p>
+						<div class="day-highlight">
+							<span class="highlight-tag">🏛️ 大皇宫</span>
+							<span class="highlight-tag">🙏 玉佛寺</span>
+							<span class="highlight-tag">🏠 柚木行宫</span>
+						</div>
+					</div>
+				</div>
 			</div>
 			<div class="day">
 				<h4>第三天：曼谷 → 芭提雅</h4>
-				<p>早餐后，前往【珠宝中心】欣赏享誉世界的泰国著名红蓝宝石。随后前往【皮革展示中心】。午餐后乘车前往海滨度假胜地芭提雅，抵达后前往【热带水果园】，品尝各种时令水果。晚餐后可自由漫步芭提雅海滩。</p>
+				<div class="day-content">
+					<img src="img/tour3.jpg" alt="芭提雅海滩" class="day-img">
+					<div class="day-text">
+						<p>早餐后，前往【珠宝中心】欣赏享誉世界的泰国著名红蓝宝石。随后前往【皮革展示中心】。午餐后乘车前往海滨度假胜地芭提雅，抵达后前往【热带水果园】，品尝各种时令水果。晚餐后可自由漫步芭提雅海滩。</p>
+						<div class="day-highlight">
+							<span class="highlight-tag">💎 珠宝中心</span>
+							<span class="highlight-tag">🍍 热带水果园</span>
+							<span class="highlight-tag">🏖️ 芭提雅海滩</span>
+						</div>
+					</div>
+				</div>
 			</div>
 			<div class="day">
 				<h4>第四天：芭提雅海岛一日游</h4>
-				<p>早餐后，搭乘快艇前往【格兰岛】，在岛上您可自费参加各项水上活动：降落伞、水上摩托艇、香蕉船等。午餐享用岛上海鲜餐。下午返回芭提雅，前往【东芭乐园】，观赏民俗表演、大象表演。</p>
+				<div class="day-content">
+					<img src="img/tour4.jpg" alt="格兰岛" class="day-img">
+					<div class="day-text">
+						<p>早餐后，搭乘快艇前往【格兰岛】，在岛上您可自费参加各项水上活动：降落伞、水上摩托艇、香蕉船等。午餐享用岛上海鲜餐。下午返回芭提雅，前往【东芭乐园】，观赏民俗表演、大象表演。</p>
+						<div class="day-highlight">
+							<span class="highlight-tag">🚤 快艇出海</span>
+							<span class="highlight-tag">🤿 浮潜体验</span>
+							<span class="highlight-tag">🐘 大象表演</span>
+						</div>
+					</div>
+				</div>
 			</div>
 			<div class="day">
 				<h4>第五天：芭提雅 → 曼谷</h4>
-				<p>早餐后，前往【金佛寺】参拜泰国著名的四面佛，为家人朋友祈福。随后前往【土特产店】购买伴手礼。午餐后乘车返回曼谷，途中经过【毒蛇研究中心】，观赏人蛇表演。晚餐后可自由活动。</p>
+				<div class="day-content">
+					<img src="img/tour5.jpg" alt="金佛寺" class="day-img">
+					<div class="day-text">
+						<p>早餐后，前往【金佛寺】参拜泰国著名的四面佛，为家人朋友祈福。随后前往【土特产店】购买伴手礼。午餐后乘车返回曼谷，途中经过【毒蛇研究中心】，观赏人蛇表演。晚餐后可自由活动。</p>
+						<div class="day-highlight">
+							<span class="highlight-tag">🙏 四面佛</span>
+							<span class="highlight-tag">🎁 特产购物</span>
+							<span class="highlight-tag">🐍 人蛇表演</span>
+						</div>
+					</div>
+				</div>
 			</div>
 			<div class="day">
 				<h4>第六天：曼谷 → 杭州</h4>
-				<p>早餐后，前往【KING POWER免税店】自由购物，这里有各类国际品牌商品。午餐后专车送往曼谷国际机场，搭乘国际航班返回杭州，结束愉快的泰国之旅！</p>
+				<div class="day-content">
+					<img src="img/tour6.jpg" alt="免税店购物" class="day-img">
+					<div class="day-text">
+						<p>早餐后，前往【KING POWER免税店】自由购物，这里有各类国际品牌商品。午餐后专车送往曼谷国际机场，搭乘国际航班返回杭州，结束愉快的泰国之旅！</p>
+						<div class="day-highlight">
+							<span class="highlight-tag">🛍️ 免税购物</span>
+							<span class="highlight-tag">✈️ 返程</span>
+						</div>
+					</div>
+				</div>
 			</div>
 		</div>
 	</div>
 	
-	<div class="tour-section">
+	<div class="tour-section scroll-animate animate-delay-200">
 		<h3>费用包含</h3>
 		<ul>
 			<li>杭州至曼谷往返国际机票及税费</li>
@@ -349,7 +470,7 @@
 		</ul>
 	</div>
 	
-	<div class="tour-section">
+	<div class="tour-section scroll-animate animate-delay-300">
 		<h3>费用不含</h3>
 		<ul>
 			<li>护照费、签证费（如需代办）</li>
@@ -361,7 +482,7 @@
 		</ul>
 	</div>
 	
-	<div class="tour-section">
+	<div class="tour-section scroll-animate animate-delay-400">
 		<h3>预订须知</h3>
 		<div class="tour-notes">
 			<h4>预订说明</h4>
