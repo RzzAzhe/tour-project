@@ -130,11 +130,12 @@ nav #logo .logo-icon svg {
 nav #logo .logo-text {
     display: flex;
     flex-direction: column;
-    line-height: 1.2;
+    line-height: 1.1;
+    margin-left: 4px;
 }
 
 nav #logo .logo-title {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
     color: #ffffff;
     letter-spacing: 1px;
@@ -142,10 +143,11 @@ nav #logo .logo-title {
 }
 
 nav #logo .logo-subtitle {
-    font-size: 11px;
+    font-size: 10px;
     color: rgba(255, 255, 255, 0.85);
-    letter-spacing: 0.5px;
+    letter-spacing: 1px;
     margin-top: 2px;
+    white-space: nowrap;
 }
 
 nav #logo img {
