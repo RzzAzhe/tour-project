@@ -1998,9 +1998,13 @@ hgroup {
     transform: translateX(22px);
 }
 
-.login-page .list, .register-page .list, .profile-page .list {
+.list.login-page, .list.register-page, .list.profile-page {
     width: 100%;
     float: none;
+}
+
+.login-page .sidebar, .register-page .sidebar, .profile-page .sidebar {
+    display: none;
 }
 
 .login-container, .register-container {
