@@ -875,8 +875,8 @@ hgroup {
 .user-trigger {
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 6px 12px;
+    gap: 8px;
+    padding: 4px 8px;
     border-radius: var(--radius-md);
     cursor: pointer;
     transition: all var(--transition-normal);
@@ -888,8 +888,8 @@ hgroup {
 }
 
 .user-avatar {
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     display: flex;
@@ -897,21 +897,27 @@ hgroup {
     justify-content: center;
     color: #ffffff;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 13px;
     object-fit: cover;
+    flex-shrink: 0;
 }
 
 .user-name {
     color: #ffffff;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 500;
+    max-width: 80px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .dropdown-arrow {
-    width: 16px;
-    height: 16px;
+    width: 14px;
+    height: 14px;
     color: rgba(255, 255, 255, 0.8);
     transition: transform var(--transition-normal);
+    flex-shrink: 0;
 }
 
 .user-menu:hover .dropdown-arrow {
@@ -1996,6 +2002,12 @@ hgroup {
 
 .toggle-switch input:checked + .slider::before {
     transform: translateX(22px);
+}
+
+#container {
+    width: 1263px;
+    margin: 40px auto;
+    overflow: hidden;
 }
 
 .list.login-page, .list.register-page, .list.profile-page {
