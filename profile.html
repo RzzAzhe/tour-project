@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+	<meta charset="UTF-8">
+	<title>个人中心--旅游网站</title>
+	<link rel="stylesheet" href="css/column.css">
+	<link rel="stylesheet" href="css/basic.css">
+</head>
+<body>
+<header>
+	<nav id="nav">
+	<div id="logo">
+		<a href="index.html">
+			<div class="logo-icon">
+				<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path d="M21 16V14L13 9V3.5C13 2.67 12.33 2 11.5 2C10.67 2 10 2.67 10 3.5V9L2 14V16L10 13.5V19L8 20.5V22L11.5 21L15 22V20.5L13 19V13.5L21 16Z" fill="#3b82f6"/>
+					<path d="M11.5 2C10.67 2 10 2.67 10 3.5V9L2 14V16L10 13.5V19L8 20.5V22L11.5 21L15 22V20.5L13 19V13.5L21 16V14L13 9V3.5C13 2.67 12.33 2 11.5 2Z" fill="url(#gradient)" fill-opacity="0.8"/>
+					<defs>
+						<linearGradient id="gradient" x1="2" y1="2" x2="22" y2="22">
+							<stop offset="0%" stop-color="#3b82f6"/>
+							<stop offset="100%" stop-color="#06b6d4"/>
+						</linearGradient>
+					</defs>
+				</svg>
+			</div>
+			<div class="logo-text">
+				<span class="logo-title">雪花旅游</span>
+				<span class="logo-subtitle">XUEHUA TRAVEL</span>
+			</div>
+		</a>
+	</div>
+	<ul>
+		<li><a href="index.html">首页</a></li>
+		<li><a href="informations.html">旅游资讯</a></li>
+		<li><a href="ticket.html">机票订购</a></li>
+		<li><a href="scenery.html">风景欣赏</a></li>
+		<li><a href="about.html">公司简介</a></li>
+	</ul>
+	<div id="user-area" class="user-area">
+		<div id="guest-buttons" class="guest-buttons">
+			<a href="login.html" class="btn-login">登录</a>
+			<a href="register.html" class="btn-register">注册</a>
+		</div>
+		<div id="user-menu" class="user-menu" style="display: none;">
+			<div class="user-trigger">
+				<img src="" alt="用户头像" class="user-avatar" id="user-avatar">
+				<span class="user-name" id="user-name">用户名</span>
+				<svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<polyline points="6 9 12 15 18 9"></polyline>
+				</svg>
+			</div>
+			<div class="user-dropdown" id="user-dropdown">
+				<a href="profile.html" class="dropdown-item">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+						<circle cx="12" cy="7" r="4"></circle>
+					</svg>
+					个人信息
+				</a>
+				<a href="profile.html#orders" class="dropdown-item">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+						<line x1="3" y1="6" x2="21" y2="6"></line>
+						<path d="M16 10a4 4 0 0 1-8 0"></path>
+					</svg>
+					我的订单
+				</a>
+				<a href="profile.html#favorites" class="dropdown-item">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+					</svg>
+					我的收藏
+				</a>
+				<div class="dropdown-divider"></div>
+				<a href="#" class="dropdown-item" id="btn-logout">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+						<polyline points="16 17 21 12 16 7"></polyline>
+						<line x1="21" y1="12" x2="9" y2="12"></line>
+					</svg>
+					退出登录
+				</a>
+			</div>
+		</div>
+	</div>
+	</nav>
+</header>
+<div id="headline">
+	<div class="headline">
+		<hgroup>
+			<h2>个人中心</h2>
+			<p>管理您的账户信息、订单和收藏，享受个性化的旅游服务。</p>
+		</hgroup>
+		<div class="features">
+			<div class="feature">
+				<div class="feature-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+						<circle cx="12" cy="7" r="4"></circle>
+					</svg>
+				</div>
+				<div class="feature-title">个人信息</div>
+				<div class="feature-desc">完善个人资料</div>
+			</div>
+			<div class="feature">
+				<div class="feature-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+						<polyline points="14 2 14 8 20 8"></polyline>
+					</svg>
+				</div>
+				<div class="feature-title">我的订单</div>
+				<div class="feature-desc">查看订单状态</div>
+			</div>
+			<div class="feature">
+				<div class="feature-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+					</svg>
+				</div>
+				<div class="feature-title">我的收藏</div>
+				<div class="feature-desc">收藏心仪线路</div>
+			</div>
+		</div>
+		<div class="decoration decoration-1"></div>
+		<div class="decoration decoration-2"></div>
+		<div class="decoration decoration-3"></div>
+	</div>
+</div>
+<div id="container">
+	<article class="list profile-page">
+		<div class="profile-container scroll-animate">
+			<div class="profile-sidebar">
+				<div class="profile-card">
+					<div class="profile-avatar-wrapper">
+						<div class="profile-avatar" id="profile-avatar">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+								<circle cx="12" cy="7" r="4"></circle>
+							</svg>
+						</div>
+					</div>
+					<h3 class="profile-username" id="profile-username">用户名</h3>
+					<p class="profile-email" id="profile-email">email@example.com</p>
+					<div class="profile-stats">
+						<div class="stat-item">
+							<span class="stat-number" id="stat-orders">3</span>
+							<span class="stat-label">订单</span>
+						</div>
+						<div class="stat-item">
+							<span class="stat-number" id="stat-favorites">5</span>
+							<span class="stat-label">收藏</span>
+						</div>
+						<div class="stat-item">
+							<span class="stat-number" id="stat-coupons">2</span>
+							<span class="stat-label">优惠券</span>
+						</div>
+					</div>
+				</div>
+				<div class="profile-nav">
+					<a href="#info" class="nav-item active" data-tab="info">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+							<circle cx="12" cy="7" r="4"></circle>
+						</svg>
+						个人信息
+					</a>
+					<a href="#orders" class="nav-item" data-tab="orders">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+							<line x1="3" y1="6" x2="21" y2="6"></line>
+							<path d="M16 10a4 4 0 0 1-8 0"></path>
+						</svg>
+						我的订单
+					</a>
+					<a href="#favorites" class="nav-item" data-tab="favorites">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+						</svg>
+						我的收藏
+					</a>
+					<a href="#coupons" class="nav-item" data-tab="coupons">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M20.5 16.05a1 1 0 0 1-.41.81 1 1 0 0 1-.9.14l-16-5.72a1 1 0 0 1-.69-1A1 1 0 0 1 3 9.34l16-5.68a1 1 0 0 1 .9.14 1 1 0 0 1 .41.81v6.4a1.44 1.44 0 0 0 0 .26 1 1 0 0 1-.08.28 1.64 1.64 0 0 0-.23.5"></path>
+							<circle cx="6.5" cy="9.5" r="1.5"></circle>
+							<circle cx="9.5" cy="9.5" r="1.5"></circle>
+							<circle cx="12.5" cy="9.5" r="1.5"></circle>
+							<circle cx="9.5" cy="14.5" r="1.5"></circle>
+							<circle cx="12.5" cy="14.5" r="1.5"></circle>
+							<circle cx="15.5" cy="14.5" r="1.5"></circle>
+						</svg>
+						优惠券
+					</a>
+					<a href="#settings" class="nav-item" data-tab="settings">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<circle cx="12" cy="12" r="3"></circle>
+							<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+						</svg>
+						账户设置
+					</a>
+				</div>
+			</div>
+			<div class="profile-content">
+				<div class="tab-content active" id="tab-info">
+					<div class="content-header">
+						<h2>个人信息</h2>
+						<p>完善您的个人信息，以便提供更好的服务</p>
+					</div>
+					<div class="info-form">
+						<form id="infoForm">
+							<div class="form-row">
+								<div class="form-group">
+									<label>用户名</label>
+									<input type="text" id="edit-username" placeholder="用户名" readonly>
+								</div>
+								<div class="form-group">
+									<label>昵称</label>
+									<input type="text" id="edit-nickname" placeholder="请输入昵称">
+								</div>
+							</div>
+							<div class="form-row">
+								<div class="form-group">
+									<label>邮箱</label>
+									<input type="email" id="edit-email" placeholder="请输入邮箱">
+								</div>
+								<div class="form-group">
+									<label>手机号</label>
+									<input type="tel" id="edit-phone" placeholder="请输入手机号">
+								</div>
+							</div>
+							<div class="form-row">
+								<div class="form-group">
+									<label>性别</label>
+									<div class="radio-group">
+										<label class="radio-item">
+											<input type="radio" name="gender" value="male">
+											<span>男</span>
+										</label>
+										<label class="radio-item">
+											<input type="radio" name="gender" value="female">
+											<span>女</span>
+										</label>
+										<label class="radio-item">
+											<input type="radio" name="gender" value="secret">
+											<span>保密</span>
+										</label>
+									</div>
+								</div>
+								<div class="form-group">
+									<label>生日</label>
+									<input type="date" id="edit-birthday">
+								</div>
+							</div>
+							<div class="form-group">
+								<label>个人简介</label>
+								<textarea id="edit-bio" rows="4" placeholder="介绍一下自己吧..."></textarea>
+							</div>
+							<button type="submit" class="btn-submit">保存修改</button>
+						</form>
+					</div>
+				</div>
+				
+				<div class="tab-content" id="tab-orders">
+					<div class="content-header">
+						<h2>我的订单</h2>
+						<p>查看您的所有旅游订单</p>
+					</div>
+					<div class="order-filters">
+						<button class="filter-btn active" data-status="all">全部订单</button>
+						<button class="filter-btn" data-status="pending">待付款</button>
+						<button class="filter-btn" data-status="paid">已付款</button>
+						<button class="filter-btn" data-status="completed">已完成</button>
+						<button class="filter-btn" data-status="cancelled">已取消</button>
+					</div>
+					<div class="orders-list">
+						<div class="order-card" data-status="paid">
+							<div class="order-header">
+								<span class="order-number">订单号：XH20240420001</span>
+								<span class="order-status paid">已付款</span>
+								<span class="order-date">2024-04-20</span>
+							</div>
+							<div class="order-body">
+								<img src="img/tour1.jpg" alt="曼谷-芭提雅6日游" class="order-img">
+								<div class="order-info">
+									<h3 class="order-title">曼谷-芭提雅6日游</h3>
+									<p class="order-desc">包团特惠，超丰富景点，升级1晚国五，无自费</p>
+									<div class="order-details">
+										<span>出行日期：2024-05-15</span>
+										<span>人数：2人</span>
+										<span>类型：国内长线</span>
+									</div>
+								</div>
+								<div class="order-price">
+									<span class="price-label">订单金额</span>
+									<span class="price-value">¥5,728</span>
+								</div>
+							</div>
+							<div class="order-footer">
+								<div class="order-actions">
+									<button class="action-btn secondary">查看详情</button>
+									<button class="action-btn">申请发票</button>
+									<button class="action-btn primary">再次预订</button>
+								</div>
+							</div>
+						</div>
+						
+						<div class="order-card" data-status="completed">
+							<div class="order-header">
+								<span class="order-number">订单号：XH20240315002</span>
+								<span class="order-status completed">已完成</span>
+								<span class="order-date">2024-03-15</span>
+							</div>
+							<div class="order-body">
+								<img src="img/tour3.jpg" alt="海南双飞5日游" class="order-img">
+								<div class="order-info">
+									<h3 class="order-title">海南双飞5日游</h3>
+									<p class="order-desc">热带风情，三亚度假，蜈支洲岛潜水，亚龙湾沙滩</p>
+									<div class="order-details">
+										<span>出行日期：2024-04-01</span>
+										<span>人数：3人</span>
+										<span>类型：国内短线</span>
+									</div>
+								</div>
+								<div class="order-price">
+									<span class="price-label">订单金额</span>
+									<span class="price-value">¥7,740</span>
+								</div>
+							</div>
+							<div class="order-footer">
+								<div class="order-actions">
+									<button class="action-btn secondary">查看详情</button>
+									<button class="action-btn">评价</button>
+									<button class="action-btn primary">再次预订</button>
+								</div>
+							</div>
+						</div>
+						
+						<div class="order-card" data-status="pending">
+							<div class="order-header">
+								<span class="order-number">订单号：XH20240422003</span>
+								<span class="order-status pending">待付款</span>
+								<span class="order-date">2024-04-22</span>
+							</div>
+							<div class="order-body">
+								<img src="img/tour4.jpg" alt="日本东京8日游" class="order-img">
+								<div class="order-info">
+									<h3 class="order-title">日本东京8日游</h3>
+									<p class="order-desc">东京大阪双城记，富士山、温泉、和服体验</p>
+									<div class="order-details">
+										<span>出行日期：2024-06-10</span>
+										<span>人数：2人</span>
+										<span>类型：出境短线</span>
+									</div>
+								</div>
+								<div class="order-price">
+									<span class="price-label">订单金额</span>
+									<span class="price-value">¥15,160</span>
+								</div>
+							</div>
+							<div class="order-footer">
+								<div class="order-actions">
+									<button class="action-btn secondary">取消订单</button>
+									<button class="action-btn primary">立即付款</button>
+								</div>
+								<span class="payment-tip">请在30分钟内完成支付</span>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="tab-content" id="tab-favorites">
+					<div class="content-header">
+						<h2>我的收藏</h2>
+						<p>您收藏的心仪旅游线路</p>
+					</div>
+					<div class="favorites-list">
+						<div class="favorite-card">
+							<div class="favorite-img-wrapper">
+								<img src="img/tour2.jpg" alt="马尔代夫6日游" class="favorite-img">
+								<div class="favorite-type">出境长线</div>
+								<button class="remove-favorite" title="取消收藏">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+										<line x1="18" y1="6" x2="6" y2="18"></line>
+										<line x1="6" y1="6" x2="18" y2="18"></line>
+									</svg>
+								</button>
+							</div>
+							<div class="favorite-info">
+								<h3 class="favorite-title">马尔代夫6日自助游</h3>
+								<p class="favorite-desc">浪漫海岛之旅，享受蓝天白云沙滩，升级水上别墅</p>
+								<div class="favorite-meta">
+									<span>满意度 95%</span>
+									<span>收藏于 2024-04-15</span>
+								</div>
+								<div class="favorite-footer">
+									<span class="favorite-price">¥<strong>8,864</strong><span>/人起</span></span>
+									<div class="favorite-actions">
+										<button class="action-btn">查看详情</button>
+										<button class="action-btn primary">立即预订</button>
+									</div>
+								</div>
+							</div>
+						</div>
+						
+						<div class="favorite-card">
+							<div class="favorite-img-wrapper">
+								<img src="img/tour5.jpg" alt="法瑞意德12日游" class="favorite-img">
+								<div class="favorite-type">出境长线</div>
+								<button class="remove-favorite" title="取消收藏">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+										<line x1="18" y1="6" x2="6" y2="18"></line>
+										<line x1="6" y1="6" x2="18" y2="18"></line>
+									</svg>
+								</button>
+							</div>
+							<div class="favorite-info">
+								<h3 class="favorite-title">法瑞意德12日游</h3>
+								<p class="favorite-desc">欧洲四国深度游，巴黎铁塔、瑞士雪山、意大利水城</p>
+								<div class="favorite-meta">
+									<span>满意度 89%</span>
+									<span>收藏于 2024-04-10</span>
+								</div>
+								<div class="favorite-footer">
+									<span class="favorite-price">¥<strong>12,864</strong><span>/人起</span></span>
+									<div class="favorite-actions">
+										<button class="action-btn">查看详情</button>
+										<button class="action-btn primary">立即预订</button>
+									</div>
+								</div>
+							</div>
+						</div>
+						
+						<div class="favorite-card">
+							<div class="favorite-img-wrapper">
+								<img src="img/tour8.jpg" alt="土耳其9日游" class="favorite-img">
+								<div class="favorite-type">出境长线</div>
+								<button class="remove-favorite" title="取消收藏">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+										<line x1="18" y1="6" x2="6" y2="18"></line>
+										<line x1="6" y1="6" x2="18" y2="18"></line>
+									</svg>
+								</button>
+							</div>
+							<div class="favorite-info">
+								<h3 class="favorite-title">花样姐姐土耳其9日游</h3>
+								<p class="favorite-desc">热气球、棉花堡、蓝色清真寺，浪漫土耳其</p>
+								<div class="favorite-meta">
+									<span>满意度 93%</span>
+									<span>收藏于 2024-04-05</span>
+								</div>
+								<div class="favorite-footer">
+									<span class="favorite-price">¥<strong>7,999</strong><span>/人起</span></span>
+									<div class="favorite-actions">
+										<button class="action-btn">查看详情</button>
+										<button class="action-btn primary">立即预订</button>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="tab-content" id="tab-coupons">
+					<div class="content-header">
+						<h2>优惠券</h2>
+						<p>您的专属优惠券，为您省钱</p>
+					</div>
+					<div class="coupon-tabs">
+						<button class="coupon-tab active" data-type="available">可使用</button>
+						<button class="coupon-tab" data-type="used">已使用</button>
+						<button class="coupon-tab" data-type="expired">已过期</button>
+					</div>
+					<div class="coupons-list">
+						<div class="coupon-card">
+							<div class="coupon-left">
+								<span class="coupon-value">¥200</span>
+								<span class="coupon-condition">满2000可用</span>
+							</div>
+							<div class="coupon-right">
+								<h4 class="coupon-title">新人专享优惠券</h4>
+								<p class="coupon-desc">适用于所有旅游线路</p>
+								<p class="coupon-expire">有效期至：2024-12-31</p>
+								<button class="coupon-btn">立即使用</button>
+							</div>
+						</div>
+						
+						<div class="coupon-card">
+							<div class="coupon-left">
+								<span class="coupon-value">¥100</span>
+								<span class="coupon-condition">满1000可用</span>
+							</div>
+							<div class="coupon-right">
+								<h4 class="coupon-title">会员专享优惠券</h4>
+								<p class="coupon-desc">适用于国内短线游</p>
+								<p class="coupon-expire">有效期至：2024-06-30</p>
+								<button class="coupon-btn">立即使用</button>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="tab-content" id="tab-settings">
+					<div class="content-header">
+						<h2>账户设置</h2>
+						<p>管理您的账户安全和偏好设置</p>
+					</div>
+					<div class="settings-section">
+						<h3>安全设置</h3>
+						<div class="settings-item">
+							<div class="settings-info">
+								<h4>修改密码</h4>
+								<p>定期修改密码可以保护账户安全</p>
+							</div>
+							<button class="action-btn">修改</button>
+						</div>
+						<div class="settings-item">
+							<div class="settings-info">
+								<h4>绑定手机</h4>
+								<p>已绑定：138****8888</p>
+							</div>
+							<button class="action-btn">更换</button>
+						</div>
+						<div class="settings-item">
+							<div class="settings-info">
+								<h4>绑定邮箱</h4>
+								<p>已绑定：user@example.com</p>
+							</div>
+							<button class="action-btn">更换</button>
+						</div>
+					</div>
+					
+					<div class="settings-section">
+						<h3>通知设置</h3>
+						<div class="settings-item">
+							<div class="settings-info">
+								<h4>订单通知</h4>
+								<p>订单状态变更时发送通知</p>
+							</div>
+							<label class="toggle-switch">
+								<input type="checkbox" checked>
+								<span class="slider"></span>
+							</label>
+						</div>
+						<div class="settings-item">
+							<div class="settings-info">
+								<h4>促销活动</h4>
+								<p>接收优惠活动和促销信息</p>
+							</div>
+							<label class="toggle-switch">
+								<input type="checkbox" checked>
+								<span class="slider"></span>
+							</label>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</article>
+</div>
+
+<footer id="footer" class="scroll-animate">
+<div class="top">
+<div class="block left">
+<h3>合作伙伴</h3>
+<hr>
+<ul>
+	<li>途牛旅游网</li>
+	<li>驴妈妈旅游网</li>
+	<li>携程旅游</li>
+	<li>中国去青年旅行社</li>
+</ul>
+
+</div>
+<div class="block middle">
+<h3>旅游FAQ</h3>
+<hr>
+<ul>
+	<li>旅游合同签订方式？</li>
+	<li>儿童价是基于什么制定的？</li>
+	<li>旅游的线路品质怎么界定的？</li>
+	<li>单房差是什么？</li>
+	<li>旅游保险有那些种类？</li>
+</ul>
+</div>
+<div class="block right">
+<h3>联系方式</h3>
+<hr>
+<ul>
+	<li>微博：weibo.com/xuehua</li>
+	<li>邮件：xuehua@xuehua.com</li>
+	<li>地址：江苏盐城无名路123 号</li>
+
+</ul>
+</div>
+
+</div>
+<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
+</footer>
+<script>
+function initScrollAnimation() {
+	const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-animate-left, .scroll-animate-right, .scroll-animate-scale, .scroll-animate-fade');
+	const observerOptions = {
+		root: null,
+		rootMargin: '0px 0px -50px 0px',
+		threshold: 0.1
+	};
+	const observer = new IntersectionObserver((entries) => {
+		entries.forEach(entry => {
+			if (entry.isIntersecting) {
+				entry.target.classList.add('animate-in');
+			} else {
+				entry.target.classList.remove('animate-in');
+			}
+		});
+	}, observerOptions);
+	animatedElements.forEach(el => {
+		observer.observe(el);
+	});
+}
+document.addEventListener('DOMContentLoaded', initScrollAnimation);
+
+const navItems = document.querySelectorAll('.profile-nav .nav-item');
+const tabContents = document.querySelectorAll('.tab-content');
+
+navItems.forEach(item => {
+	item.addEventListener('click', function(e) {
+		e.preventDefault();
+		const tab = this.getAttribute('data-tab');
+		
+		navItems.forEach(nav => nav.classList.remove('active'));
+		this.classList.add('active');
+		
+		tabContents.forEach(content => content.classList.remove('active'));
+		document.getElementById('tab-' + tab).classList.add('active');
+	});
+});
+
+const hash = window.location.hash;
+if (hash) {
+	const targetNav = document.querySelector('.profile-nav .nav-item[data-tab="' + hash.substring(1) + '"]');
+	if (targetNav) {
+		targetNav.click();
+	}
+}
+
+const filterBtns = document.querySelectorAll('.filter-btn');
+const orderCards = document.querySelectorAll('.order-card');
+
+filterBtns.forEach(btn => {
+	btn.addEventListener('click', function() {
+		const status = this.getAttribute('data-status');
+		
+		filterBtns.forEach(b => b.classList.remove('active'));
+		this.classList.add('active');
+		
+		orderCards.forEach(card => {
+			if (status === 'all' || card.getAttribute('data-status') === status) {
+				card.style.display = 'block';
+			} else {
+				card.style.display = 'none';
+			}
+		});
+	});
+});
+
+const couponTabs = document.querySelectorAll('.coupon-tab');
+couponTabs.forEach(tab => {
+	tab.addEventListener('click', function() {
+		couponTabs.forEach(t => t.classList.remove('active'));
+		this.classList.add('active');
+	});
+});
+
+document.getElementById('infoForm').addEventListener('submit', function(e) {
+	e.preventDefault();
+	alert('个人信息已保存！');
+});
+
+const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+if (currentUser) {
+	document.getElementById('profile-username').textContent = currentUser.username;
+	document.getElementById('profile-email').textContent = currentUser.email || '未设置邮箱';
+	document.getElementById('edit-username').value = currentUser.username;
+	document.getElementById('edit-email').value = currentUser.email || '';
+	document.getElementById('edit-phone').value = currentUser.phone || '';
+}
+</script>
+</body>
+</html>

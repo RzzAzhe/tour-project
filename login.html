@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+	<meta charset="UTF-8">
+	<title>用户登录--旅游网站</title>
+	<link rel="stylesheet" href="css/column.css">
+	<link rel="stylesheet" href="css/basic.css">
+</head>
+<body>
+<header>
+	<nav id="nav">
+	<div id="logo">
+		<a href="index.html">
+			<div class="logo-icon">
+				<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path d="M21 16V14L13 9V3.5C13 2.67 12.33 2 11.5 2C10.67 2 10 2.67 10 3.5V9L2 14V16L10 13.5V19L8 20.5V22L11.5 21L15 22V20.5L13 19V13.5L21 16Z" fill="#3b82f6"/>
+					<path d="M11.5 2C10.67 2 10 2.67 10 3.5V9L2 14V16L10 13.5V19L8 20.5V22L11.5 21L15 22V20.5L13 19V13.5L21 16V14L13 9V3.5C13 2.67 12.33 2 11.5 2Z" fill="url(#gradient)" fill-opacity="0.8"/>
+					<defs>
+						<linearGradient id="gradient" x1="2" y1="2" x2="22" y2="22">
+							<stop offset="0%" stop-color="#3b82f6"/>
+							<stop offset="100%" stop-color="#06b6d4"/>
+						</linearGradient>
+					</defs>
+				</svg>
+			</div>
+			<div class="logo-text">
+				<span class="logo-title">雪花旅游</span>
+				<span class="logo-subtitle">XUEHUA TRAVEL</span>
+			</div>
+		</a>
+	</div>
+	<ul>
+		<li><a href="index.html">首页</a></li>
+		<li><a href="informations.html">旅游资讯</a></li>
+		<li><a href="ticket.html">机票订购</a></li>
+		<li><a href="scenery.html">风景欣赏</a></li>
+		<li><a href="about.html">公司简介</a></li>
+	</ul>
+	<div id="user-area" class="user-area">
+		<div id="guest-buttons" class="guest-buttons">
+			<a href="login.html" class="btn-login">登录</a>
+			<a href="register.html" class="btn-register">注册</a>
+		</div>
+		<div id="user-menu" class="user-menu" style="display: none;">
+			<div class="user-trigger">
+				<img src="" alt="用户头像" class="user-avatar" id="user-avatar">
+				<span class="user-name" id="user-name">用户名</span>
+				<svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<polyline points="6 9 12 15 18 9"></polyline>
+				</svg>
+			</div>
+			<div class="user-dropdown" id="user-dropdown">
+				<a href="profile.html" class="dropdown-item">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+						<circle cx="12" cy="7" r="4"></circle>
+					</svg>
+					个人信息
+				</a>
+				<a href="profile.html#orders" class="dropdown-item">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+						<line x1="3" y1="6" x2="21" y2="6"></line>
+						<path d="M16 10a4 4 0 0 1-8 0"></path>
+					</svg>
+					我的订单
+				</a>
+				<a href="profile.html#favorites" class="dropdown-item">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+					</svg>
+					我的收藏
+				</a>
+				<div class="dropdown-divider"></div>
+				<a href="#" class="dropdown-item" id="btn-logout">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+						<polyline points="16 17 21 12 16 7"></polyline>
+						<line x1="21" y1="12" x2="9" y2="12"></line>
+					</svg>
+					退出登录
+				</a>
+			</div>
+		</div>
+	</div>
+	</nav>
+</header>
+<div id="headline">
+	<div class="headline">
+		<hgroup>
+			<h2>用户登录</h2>
+			<p>欢迎回来，登录您的雪花旅游账户，开启精彩旅程。</p>
+		</hgroup>
+		<div class="features">
+			<div class="feature">
+				<div class="feature-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+						<circle cx="12" cy="7" r="4"></circle>
+					</svg>
+				</div>
+				<div class="feature-title">安全登录</div>
+				<div class="feature-desc">保障您的信息安全</div>
+			</div>
+			<div class="feature">
+				<div class="feature-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+						<polyline points="14 2 14 8 20 8"></polyline>
+					</svg>
+				</div>
+				<div class="feature-title">订单管理</div>
+				<div class="feature-desc">查看您的订单</div>
+			</div>
+			<div class="feature">
+				<div class="feature-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+					</svg>
+				</div>
+				<div class="feature-title">会员优惠</div>
+				<div class="feature-desc">专享会员价格</div>
+			</div>
+		</div>
+		<div class="decoration decoration-1"></div>
+		<div class="decoration decoration-2"></div>
+		<div class="decoration decoration-3"></div>
+	</div>
+</div>
+<div id="container">
+	<article class="list login-page">
+		<div class="login-container scroll-animate">
+			<div class="login-form">
+				<div class="form-header">
+					<h2>登录账户</h2>
+					<p>登录后可查看订单、享受会员优惠</p>
+				</div>
+				<form id="loginForm" action="#" method="post">
+					<div class="form-group">
+						<label for="username">用户名</label>
+						<div class="input-wrapper">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+								<circle cx="12" cy="7" r="4"></circle>
+							</svg>
+							<input type="text" id="username" name="username" placeholder="请输入用户名" required>
+						</div>
+					</div>
+					<div class="form-group">
+						<label for="password">密码</label>
+						<div class="input-wrapper">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+								<path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+							</svg>
+							<input type="password" id="password" name="password" placeholder="请输入密码" required>
+						</div>
+					</div>
+					<div class="form-options">
+						<label class="remember-me">
+							<input type="checkbox" id="remember" name="remember">
+							<span>记住我</span>
+						</label>
+						<a href="#" class="forgot-password">忘记密码？</a>
+					</div>
+					<button type="submit" class="btn-submit">登录</button>
+				</form>
+				<div class="form-footer">
+					<span>还没有账户？</span>
+					<a href="register.html">立即注册</a>
+				</div>
+				<div class="login-divider">
+					<span>或</span>
+				</div>
+				<div class="social-login">
+					<button class="social-btn wechat">
+						<svg viewBox="0 0 24 24" fill="currentColor">
+							<path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.045c.134 0 .24-.111.24-.245 0-.06-.024-.12-.04-.178l-.327-1.233a.49.49 0 0 1 .178-.554C23.02 17.34 24.001 15.538 24.001 13.56c0-3.21-2.931-5.832-6.614-6.098v.002h-.449zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/>
+						</svg>
+						微信登录
+					</button>
+					<button class="social-btn qq">
+						<svg viewBox="0 0 24 24" fill="currentColor">
+							<path d="M12.003 2c-2.265 0-6.29 1.364-6.29 7.325v1.195S3.55 14.96 3.55 17.474c0 .665.17 1.025.281 1.025.114 0 .902-.484 1.748-2.072 0 0-.18 2.197 1.904 3.967 0 0-.77.193-.77.545 0 .354.43.89 1.893.89l2.635.003c.79 0 1.313-.178 1.313-.532 0-.354-.522-.546-.522-.546 2.082-1.77 1.902-3.967 1.902-3.967.846 1.588 1.634 2.072 1.746 2.072.111 0 .283-.36.283-1.025 0-2.514-2.166-6.954-2.166-6.954V9.325C18.29 3.364 14.268 2 12.003 2z"/>
+						</svg>
+						QQ登录
+					</button>
+				</div>
+			</div>
+		</div>
+	</article>
+	<aside class="sidebar">
+		<div class="recommend sidebox scroll-animate">
+			<h3>热门推荐</h3>
+			<div class="tag">
+				<ul>
+					<li><a href="###">曼谷(12)</a></li>
+					<li><a href="###">东京(5)</a></li>
+					<li><a href="###">西双版纳(8)</a></li>
+					<li><a href="###">漓江(16)</a></li>
+					<li><a href="###">马尔代夫(9)</a></li>
+					<li><a href="###">巴厘岛(15)</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="hot sidebox scroll-animate">
+			<h3>热门旅游</h3>
+			<div class="figure">
+				<figure>
+					<img src="img/hot1.jpg" alt="曼谷-芭提雅6日游">
+					<figcaption>曼谷-芭提雅6日游</figcaption>
+				</figure>
+				<figure>
+					<img src="img/hot2.jpg" alt="马尔代夫双鱼6日游">
+					<figcaption>马尔代夫双鱼6日游</figcaption>
+				</figure>
+			</div>
+		</div>
+	</aside>
+</div>
+
+<footer id="footer" class="scroll-animate">
+<div class="top">
+<div class="block left">
+<h3>合作伙伴</h3>
+<hr>
+<ul>
+	<li>途牛旅游网</li>
+	<li>驴妈妈旅游网</li>
+	<li>携程旅游</li>
+	<li>中国去青年旅行社</li>
+</ul>
+
+</div>
+<div class="block middle">
+<h3>旅游FAQ</h3>
+<hr>
+<ul>
+	<li>旅游合同签订方式？</li>
+	<li>儿童价是基于什么制定的？</li>
+	<li>旅游的线路品质怎么界定的？</li>
+	<li>单房差是什么？</li>
+	<li>旅游保险有那些种类？</li>
+</ul>
+</div>
+<div class="block right">
+<h3>联系方式</h3>
+<hr>
+<ul>
+	<li>微博：weibo.com/xuehua</li>
+	<li>邮件：xuehua@xuehua.com</li>
+	<li>地址：江苏盐城无名路123 号</li>
+
+</ul>
+</div>
+
+</div>
+<div class="bottom">Copyright © XUEHUA 雪花旅行社| 苏ICP 备120110119 号| 旅行社经营许可证：L-YC-BK12345</div>
+</footer>
+<script>
+function initScrollAnimation() {
+	const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-animate-left, .scroll-animate-right, .scroll-animate-scale, .scroll-animate-fade');
+	const observerOptions = {
+		root: null,
+		rootMargin: '0px 0px -50px 0px',
+		threshold: 0.1
+	};
+	const observer = new IntersectionObserver((entries) => {
+		entries.forEach(entry => {
+			if (entry.isIntersecting) {
+				entry.target.classList.add('animate-in');
+			} else {
+				entry.target.classList.remove('animate-in');
+			}
+		});
+	}, observerOptions);
+	animatedElements.forEach(el => {
+		observer.observe(el);
+	});
+}
+document.addEventListener('DOMContentLoaded', initScrollAnimation);
+
+document.getElementById('loginForm').addEventListener('submit', function(e) {
+	e.preventDefault();
+	const username = document.getElementById('username').value;
+	const password = document.getElementById('password').value;
+	
+	if (username && password) {
+		const user = {
+			username: username,
+			avatar: '',
+			email: username + '@example.com',
+			phone: '138****8888',
+			registerDate: new Date().toLocaleDateString()
+		};
+		
+		localStorage.setItem('currentUser', JSON.stringify(user));
+		alert('登录成功！');
+		window.location.href = 'index.html';
+	} else {
+		alert('请输入用户名和密码！');
+	}
+});
+</script>
+</body>
+</html>
