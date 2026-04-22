@@ -290,14 +290,88 @@ function initScrollAnimation() {
 }
 document.addEventListener('DOMContentLoaded', initScrollAnimation);
 
+function validateEmail(email) {
+	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+	return emailRegex.test(email);
+}
+
+function getUsers() {
+	const users = localStorage.getItem('users');
+	return users ? JSON.parse(users) : [];
+}
+
+function saveUsers(users) {
+	localStorage.setItem('users', JSON.stringify(users));
+}
+
+function isUsernameExists(username) {
+	const users = getUsers();
+	return users.some(user => user.username === username);
+}
+
+function isEmailExists(email) {
+	const users = getUsers();
+	return users.some(user => user.email === email);
+}
+
 document.getElementById('registerForm').addEventListener('submit', function(e) {
 	e.preventDefault();
-	const username = document.getElementById('reg-username').value;
-	const email = document.getElementById('reg-email').value;
-	const phone = document.getElementById('reg-phone').value;
+	const username = document.getElementById('reg-username').value.trim();
+	const email = document.getElementById('reg-email').value.trim();
+	const phone = document.getElementById('reg-phone').value.trim();
 	const password = document.getElementById('reg-password').value;
 	const confirmPassword = document.getElementById('reg-confirm-password').value;
 	const agreeTerms = document.getElementById('agree-terms').checked;
+	
+	if (!username) {
+		alert('请输入用户名！');
+		return;
+	}
+	
+	if (username.length < 4) {
+		alert('用户名至少需要4位字符！');
+		return;
+	}
+	
+	if (isUsernameExists(username)) {
+		alert('该用户名已被注册，请使用其他用户名！');
+		return;
+	}
+	
+	if (!email) {
+		alert('请输入邮箱地址！');
+		return;
+	}
+	
+	if (!validateEmail(email)) {
+		alert('请输入有效的邮箱地址，格式应为：example@domain.com');
+		return;
+	}
+	
+	if (isEmailExists(email)) {
+		alert('该邮箱已被注册，请使用其他邮箱！');
+		return;
+	}
+	
+	if (!phone) {
+		alert('请输入手机号！');
+		return;
+	}
+	
+	if (phone.length < 11) {
+		alert('请输入有效的手机号！');
+		return;
+	}
+	
+	if (!password) {
+		alert('请输入密码！');
+		return;
+	}
+	
+	if (password.length < 6) {
+		alert('密码至少需要6位字符！');
+		return;
+	}
 	
 	if (password !== confirmPassword) {
 		alert('两次输入的密码不一致！');
@@ -309,25 +383,27 @@ document.getElementById('registerForm').addEventListener('submit', function(e) {
 		return;
 	}
 	
-	if (username.length < 4) {
-		alert('用户名至少需要4位字符！');
-		return;
-	}
-	
-	if (password.length < 6) {
-		alert('密码至少需要6位字符！');
-		return;
-	}
-	
 	const user = {
 		username: username,
 		email: email,
 		phone: phone,
+		password: password,
 		avatar: '',
 		registerDate: new Date().toLocaleDateString()
 	};
 	
-	localStorage.setItem('currentUser', JSON.stringify(user));
+	const users = getUsers();
+	users.push(user);
+	saveUsers(users);
+	
+	localStorage.setItem('currentUser', JSON.stringify({
+		username: user.username,
+		email: user.email,
+		phone: user.phone,
+		avatar: user.avatar,
+		registerDate: user.registerDate
+	}));
+	
 	alert('注册成功！');
 	window.location.href = 'index.html';
 });
